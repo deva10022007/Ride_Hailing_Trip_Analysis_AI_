@@ -1,0 +1,361 @@
+trip_id,pickup_zone,drop_zone,start_time,distance_km,fare,rating,cancelled
+TRP-0001,Railway Station,Suburbs,2026-12-02 12:46:00,16.36,264.33,5.0,No
+TRP-0002,Suburbs,Railway Station,2026-12-11 07:47:00,9.73,215.95,5.0,No
+TRP-0003,Railway Station,IT Corridor,2026-12-08 08:26:00,19.0,415.56,4.0,No
+TRP-0004,Downtown,Suburbs,2026-12-01 20:58:00,11.67,195.36,5.0,No
+TRP-0005,Airport,University Area,2026-12-13 22:44:00,11.73,0.0,,Yes
+TRP-0006,Railway Station,Downtown,2026-12-06 08:33:00,16.42,329.86,5.0,No
+TRP-0007,IT Corridor,Downtown,2026-12-10 11:53:00,5.04,0.0,,Yes
+TRP-0008,Downtown,Mall District,2026-12-10 17:28:00,13.75,231.2,5.0,No
+TRP-0009,Tech Park,Airport,2026-12-10 13:51:00,15.08,314.43,4.0,No
+TRP-0010,Railway Station,University Area,2026-12-11 02:20:00,10.49,225.85,2.0,No
+TRP-0011,Downtown,Tech Park,2026-12-04 09:55:00,18.11,401.57,5.0,No
+TRP-0012,Suburbs,Tech Park,2026-12-05 08:20:00,11.58,231.59,3.0,No
+TRP-0013,Tech Park,Suburbs,2026-12-01 17:29:00,14.99,0.0,,Yes
+TRP-0014,University Area,Railway Station,2026-12-07 21:21:00,7.6,178.11,5.0,No
+TRP-0015,IT Corridor,Airport,2026-12-10 12:44:00,20.52,402.87,4.0,No
+TRP-0016,Downtown,Railway Station,2026-12-02 15:32:00,17.6,342.24,5.0,No
+TRP-0017,Mall District,Suburbs,2026-12-12 15:05:00,10.64,181.08,4.0,No
+TRP-0018,Airport,Downtown,2026-12-02 07:40:00,5.66,152.83,4.0,No
+TRP-0019,Airport,Downtown,2026-12-09 16:17:00,11.99,274.1,4.0,No
+TRP-0020,University Area,Downtown,2026-12-14 13:26:00,11.81,211.78,4.0,No
+TRP-0021,Airport,IT Corridor,2026-12-09 12:17:00,20.39,360.91,3.0,No
+TRP-0022,Downtown,Railway Station,2026-12-12 17:07:00,17.8,285.85,4.0,No
+TRP-0023,Tech Park,Mall District,2026-12-04 03:08:00,19.04,376.68,5.0,No
+TRP-0024,Suburbs,Airport,2026-12-06 09:37:00,5.54,135.65,5.0,No
+TRP-0025,Mall District,Downtown,2026-12-08 20:05:00,12.73,228.97,5.0,No
+TRP-0026,Downtown,IT Corridor,2026-12-11 10:53:00,21.22,349.59,5.0,No
+TRP-0027,Downtown,IT Corridor,2026-12-02 07:44:00,19.95,325.88,5.0,No
+TRP-0028,Airport,Tech Park,2026-12-09 22:29:00,2.48,0.0,,Yes
+TRP-0029,University Area,Mall District,2026-12-14 14:07:00,14.0,239.38,5.0,No
+TRP-0030,Railway Station,Airport,2026-12-02 07:44:00,21.03,404.48,4.0,No
+TRP-0031,Tech Park,IT Corridor,2026-12-08 21:39:00,20.97,320.96,5.0,No
+TRP-0032,Mall District,Railway Station,2026-12-12 07:06:00,21.81,400.93,5.0,No
+TRP-0033,IT Corridor,Suburbs,2026-12-07 18:28:00,19.04,0.0,,Yes
+TRP-0034,Tech Park,Mall District,2026-12-11 19:36:00,9.8,218.2,5.0,No
+TRP-0035,Suburbs,Tech Park,2026-12-04 09:27:00,18.78,0.0,,Yes
+TRP-0036,IT Corridor,Suburbs,2026-12-06 19:08:00,20.9,390.39,2.0,No
+TRP-0037,Airport,Downtown,2026-12-07 01:06:00,3.28,96.54,4.0,No
+TRP-0038,University Area,Downtown,2026-12-03 09:59:00,3.08,87.69,4.0,No
+TRP-0039,Railway Station,IT Corridor,2026-12-08 15:56:00,9.78,195.2,5.0,No
+TRP-0040,University Area,Mall District,2026-12-01 05:24:00,19.32,391.74,5.0,No
+TRP-0041,Downtown,Suburbs,2026-12-02 18:37:00,13.08,287.02,4.0,No
+TRP-0042,Mall District,Downtown,2026-12-09 11:41:00,5.04,116.29,4.0,No
+TRP-0043,Suburbs,IT Corridor,2026-12-04 10:30:00,16.12,278.94,5.0,No
+TRP-0044,IT Corridor,Railway Station,2026-12-06 13:46:00,19.43,367.04,4.0,No
+TRP-0045,IT Corridor,Downtown,2026-12-08 16:04:00,6.31,144.3,3.0,No
+TRP-0046,Airport,Tech Park,2026-12-11 16:38:00,3.92,116.87,5.0,No
+TRP-0047,Downtown,IT Corridor,2026-12-11 18:24:00,21.4,411.09,3.0,No
+TRP-0048,Downtown,IT Corridor,2026-12-09 16:10:00,13.82,256.99,5.0,No
+TRP-0049,Tech Park,University Area,2026-12-08 18:31:00,4.63,0.0,,Yes
+TRP-0050,Suburbs,Downtown,2026-12-07 11:55:00,8.97,200.42,4.0,No
+TRP-0051,Suburbs,IT Corridor,2026-12-10 10:31:00,21.2,372.26,5.0,No
+TRP-0052,University Area,IT Corridor,2026-12-05 15:56:00,11.93,220.75,5.0,No
+TRP-0053,Airport,IT Corridor,2026-12-11 21:25:00,15.13,275.13,5.0,No
+TRP-0054,Downtown,Railway Station,2026-12-12 00:05:00,8.2,166.38,4.0,No
+TRP-0055,IT Corridor,University Area,2026-12-08 18:55:00,20.05,391.34,1.0,No
+TRP-0056,Downtown,Suburbs,2026-12-10 17:59:00,20.41,313.79,3.0,No
+TRP-0057,Airport,Tech Park,2026-12-12 08:46:00,2.93,0.0,,Yes
+TRP-0058,University Area,IT Corridor,2026-12-14 08:48:00,18.46,440.22,5.0,No
+TRP-0059,Railway Station,Downtown,2026-12-12 04:50:00,4.74,112.14,5.0,No
+TRP-0060,Suburbs,Mall District,2026-12-02 07:51:00,6.12,126.73,5.0,No
+TRP-0061,Airport,Tech Park,2026-12-11 05:36:00,3.06,97.93,3.0,No
+TRP-0062,Airport,Tech Park,2026-12-06 08:05:00,18.12,442.11,3.0,No
+TRP-0063,Railway Station,Tech Park,2026-12-04 09:56:00,15.38,373.89,4.0,No
+TRP-0064,Downtown,Airport,2026-12-10 13:24:00,4.92,117.82,4.0,No
+TRP-0065,University Area,Railway Station,2026-12-11 16:36:00,10.5,189.32,4.0,No
+TRP-0066,Railway Station,Tech Park,2026-12-13 11:02:00,6.78,147.88,5.0,No
+TRP-0067,IT Corridor,Downtown,2026-12-08 17:38:00,13.35,246.9,3.0,No
+TRP-0068,Mall District,University Area,2026-12-14 18:30:00,12.42,274.79,4.0,No
+TRP-0069,Airport,Downtown,2026-12-08 13:50:00,3.66,0.0,,Yes
+TRP-0070,Suburbs,Tech Park,2026-12-08 08:20:00,2.5,88.25,4.0,No
+TRP-0071,Mall District,Airport,2026-12-10 16:09:00,9.61,237.04,5.0,No
+TRP-0072,Downtown,Suburbs,2026-12-06 17:18:00,15.21,241.23,4.0,No
+TRP-0073,University Area,Airport,2026-12-07 08:09:00,13.49,357.96,3.0,No
+TRP-0074,IT Corridor,Airport,2026-12-08 11:26:00,17.53,346.9,3.0,No
+TRP-0075,IT Corridor,Suburbs,2026-12-05 20:10:00,8.13,166.67,4.0,No
+TRP-0076,University Area,Tech Park,2026-12-01 08:05:00,15.38,346.9,2.0,No
+TRP-0077,University Area,IT Corridor,2026-12-11 14:21:00,19.34,347.42,5.0,No
+TRP-0078,Tech Park,Downtown,2026-12-06 20:30:00,9.11,182.98,3.0,No
+TRP-0079,Tech Park,Suburbs,2026-12-01 20:23:00,9.08,50.0,,Yes
+TRP-0080,Railway Station,IT Corridor,2026-12-10 09:26:00,7.84,195.66,5.0,No
+TRP-0081,University Area,Suburbs,2026-12-12 13:37:00,20.54,393.71,5.0,No
+TRP-0082,Tech Park,Mall District,2026-12-07 07:52:00,11.13,219.11,5.0,No
+TRP-0083,Downtown,Tech Park,2026-12-02 09:59:00,9.23,0.0,,Yes
+TRP-0084,Mall District,IT Corridor,2026-12-14 22:29:00,10.55,223.48,4.0,No
+TRP-0085,Mall District,Suburbs,2026-12-14 18:15:00,9.77,193.72,5.0,No
+TRP-0086,Mall District,Railway Station,2026-12-13 17:39:00,18.46,289.18,5.0,No
+TRP-0087,Tech Park,Railway Station,2026-12-11 19:26:00,2.8,86.9,4.0,No
+TRP-0088,Suburbs,Downtown,2026-12-01 08:24:00,8.27,198.42,4.0,No
+TRP-0089,IT Corridor,Suburbs,2026-12-12 20:51:00,16.77,335.87,4.0,No
+TRP-0090,Downtown,Airport,2026-12-03 11:32:00,22.45,471.37,4.0,No
+TRP-0091,IT Corridor,Suburbs,2026-12-09 20:13:00,3.56,0.0,,Yes
+TRP-0092,IT Corridor,Railway Station,2026-12-07 16:52:00,21.67,417.17,4.0,No
+TRP-0093,IT Corridor,University Area,2026-12-06 20:23:00,12.95,262.7,5.0,No
+TRP-0094,Suburbs,IT Corridor,2026-12-04 09:51:00,19.95,389.48,5.0,No
+TRP-0095,Tech Park,University Area,2026-12-04 18:38:00,15.89,372.14,4.0,No
+TRP-0096,Suburbs,Tech Park,2026-12-07 08:10:00,21.59,450.77,2.0,No
+TRP-0097,Airport,IT Corridor,2026-12-08 21:44:00,7.2,146.77,4.0,No
+TRP-0098,Suburbs,IT Corridor,2026-12-01 09:02:00,3.43,105.18,4.0,No
+TRP-0099,Railway Station,Downtown,2026-12-01 11:13:00,4.48,0.0,,Yes
+TRP-0100,IT Corridor,Railway Station,2026-12-01 13:01:00,18.05,362.19,4.0,No
+TRP-0101,Downtown,IT Corridor,2026-12-07 08:54:00,8.91,0.0,,Yes
+TRP-0102,IT Corridor,Suburbs,2026-12-07 17:11:00,20.85,0.0,,Yes
+TRP-0103,Tech Park,Railway Station,2026-12-03 07:42:00,13.76,265.43,1.0,No
+TRP-0104,IT Corridor,Downtown,2026-12-04 19:31:00,19.57,379.04,3.0,No
+TRP-0105,University Area,Airport,2026-12-09 16:54:00,18.71,354.59,5.0,No
+TRP-0106,Suburbs,IT Corridor,2026-12-06 08:30:00,2.81,0.0,,Yes
+TRP-0107,Downtown,Suburbs,2026-12-06 18:50:00,20.27,436.02,3.0,No
+TRP-0108,Tech Park,University Area,2026-12-10 17:03:00,2.28,65.99,4.0,No
+TRP-0109,University Area,Airport,2026-12-03 07:34:00,13.08,282.87,2.0,No
+TRP-0110,IT Corridor,Railway Station,2026-12-13 16:07:00,19.18,295.85,4.0,No
+TRP-0111,Tech Park,Mall District,2026-12-10 19:50:00,10.24,243.16,3.0,No
+TRP-0112,Tech Park,Mall District,2026-12-04 18:43:00,2.45,86.69,3.0,No
+TRP-0113,University Area,Mall District,2026-12-14 06:46:00,16.06,265.0,3.0,No
+TRP-0114,Airport,IT Corridor,2026-12-06 08:55:00,11.74,307.05,4.0,No
+TRP-0115,Mall District,Suburbs,2026-12-13 14:05:00,18.09,335.92,5.0,No
+TRP-0116,IT Corridor,Suburbs,2026-12-11 19:51:00,17.3,313.19,3.0,No
+TRP-0117,Tech Park,Suburbs,2026-12-12 18:55:00,14.56,321.84,4.0,No
+TRP-0118,Railway Station,Airport,2026-12-13 21:30:00,9.86,208.02,3.0,No
+TRP-0119,Airport,Suburbs,2026-12-03 17:02:00,4.21,118.2,4.0,No
+TRP-0120,Railway Station,Tech Park,2026-12-05 08:58:00,7.47,156.19,5.0,No
+TRP-0121,IT Corridor,Suburbs,2026-12-03 17:40:00,8.18,179.84,5.0,No
+TRP-0122,Railway Station,University Area,2026-12-07 22:36:00,3.66,87.18,4.0,No
+TRP-0123,Tech Park,Mall District,2026-12-06 19:05:00,5.56,50.0,,Yes
+TRP-0124,IT Corridor,Suburbs,2026-12-06 18:35:00,10.42,252.39,2.0,No
+TRP-0125,Downtown,University Area,2026-12-09 07:56:00,4.24,98.41,3.0,No
+TRP-0126,Downtown,IT Corridor,2026-12-10 12:24:00,16.62,337.19,4.0,No
+TRP-0127,Suburbs,IT Corridor,2026-12-08 09:31:00,21.28,496.63,4.0,No
+TRP-0128,Railway Station,Tech Park,2026-12-04 14:29:00,11.02,191.76,5.0,No
+TRP-0129,Downtown,IT Corridor,2026-12-02 21:28:00,13.45,231.94,2.0,No
+TRP-0130,IT Corridor,Railway Station,2026-12-06 20:07:00,11.64,217.78,3.0,No
+TRP-0131,Downtown,Mall District,2026-12-12 19:59:00,5.3,151.1,2.0,No
+TRP-0132,Tech Park,Downtown,2026-12-14 18:20:00,18.31,351.87,3.0,No
+TRP-0133,Railway Station,IT Corridor,2026-12-05 00:38:00,3.46,90.43,3.0,No
+TRP-0134,Railway Station,Downtown,2026-12-04 16:29:00,8.68,186.85,5.0,No
+TRP-0135,Railway Station,Tech Park,2026-12-13 16:04:00,9.16,167.59,5.0,No
+TRP-0136,Railway Station,IT Corridor,2026-12-14 04:59:00,17.42,365.2,5.0,No
+TRP-0137,Railway Station,Tech Park,2026-12-13 09:21:00,10.38,238.2,4.0,No
+TRP-0138,Tech Park,Suburbs,2026-12-14 20:19:00,10.49,202.0,3.0,No
+TRP-0139,Downtown,Suburbs,2026-12-06 17:07:00,8.83,163.81,5.0,No
+TRP-0140,Suburbs,IT Corridor,2026-12-10 09:54:00,5.01,124.03,5.0,No
+TRP-0141,Downtown,Airport,2026-12-10 08:57:00,14.58,322.17,4.0,No
+TRP-0142,Mall District,Railway Station,2026-12-08 22:31:00,2.67,76.92,5.0,No
+TRP-0143,Suburbs,University Area,2026-12-06 21:26:00,8.74,179.17,5.0,No
+TRP-0144,Airport,Downtown,2026-12-12 08:20:00,19.32,517.07,5.0,No
+TRP-0145,Mall District,Railway Station,2026-12-04 13:45:00,7.08,155.69,4.0,No
+TRP-0146,IT Corridor,Downtown,2026-12-07 11:35:00,18.77,377.24,1.0,No
+TRP-0147,Mall District,Suburbs,2026-12-01 18:20:00,17.92,333.92,5.0,No
+TRP-0148,Airport,Railway Station,2026-12-05 07:11:00,14.78,343.41,2.0,No
+TRP-0149,IT Corridor,Downtown,2026-12-14 18:08:00,15.67,296.0,2.0,No
+TRP-0150,Downtown,Tech Park,2026-12-03 15:25:00,16.13,310.66,5.0,No
+TRP-0151,Mall District,Suburbs,2026-12-01 06:30:00,22.03,370.98,4.0,No
+TRP-0152,Tech Park,Downtown,2026-12-03 17:03:00,19.09,378.94,3.0,No
+TRP-0153,Tech Park,Downtown,2026-12-04 18:44:00,5.12,0.0,,Yes
+TRP-0154,Tech Park,Airport,2026-12-05 06:32:00,2.21,74.36,2.0,No
+TRP-0155,IT Corridor,Suburbs,2026-12-05 19:39:00,19.67,453.42,4.0,No
+TRP-0156,Tech Park,Mall District,2026-12-01 11:05:00,7.43,166.05,5.0,No
+TRP-0157,Suburbs,IT Corridor,2026-12-11 10:27:00,17.46,282.13,3.0,No
+TRP-0158,Tech Park,University Area,2026-12-03 19:10:00,4.99,135.66,3.0,No
+TRP-0159,Railway Station,Tech Park,2026-12-03 22:52:00,6.68,149.28,5.0,No
+TRP-0160,Tech Park,Railway Station,2026-12-03 15:44:00,16.62,0.0,,Yes
+TRP-0161,IT Corridor,Railway Station,2026-12-12 13:37:00,17.59,352.44,4.0,No
+TRP-0162,Suburbs,Tech Park,2026-12-06 09:07:00,15.94,0.0,,Yes
+TRP-0163,IT Corridor,Downtown,2026-12-08 20:46:00,11.74,224.23,2.0,No
+TRP-0164,Suburbs,Tech Park,2026-12-10 08:28:00,6.55,143.56,4.0,No
+TRP-0165,University Area,IT Corridor,2026-12-09 08:04:00,9.52,190.07,4.0,No
+TRP-0166,Downtown,Suburbs,2026-12-02 16:25:00,21.07,331.01,3.0,No
+TRP-0167,Airport,Downtown,2026-12-13 16:24:00,17.51,388.18,5.0,No
+TRP-0168,Railway Station,Airport,2026-12-12 04:12:00,21.46,435.73,3.0,No
+TRP-0169,Mall District,Railway Station,2026-12-05 22:19:00,21.91,376.67,4.0,No
+TRP-0170,Suburbs,IT Corridor,2026-12-07 09:07:00,19.78,425.75,4.0,No
+TRP-0171,Railway Station,University Area,2026-12-07 16:25:00,21.14,365.91,4.0,No
+TRP-0172,IT Corridor,Mall District,2026-12-14 12:34:00,13.45,240.3,4.0,No
+TRP-0173,Downtown,IT Corridor,2026-12-08 08:05:00,6.56,163.46,4.0,No
+TRP-0174,Tech Park,Railway Station,2026-12-08 20:49:00,3.27,96.15,5.0,No
+TRP-0175,Airport,University Area,2026-12-13 00:34:00,13.62,243.16,5.0,No
+TRP-0176,Railway Station,Tech Park,2026-12-10 13:12:00,18.17,313.35,4.0,No
+TRP-0177,IT Corridor,Mall District,2026-12-01 15:03:00,17.93,326.03,5.0,No
+TRP-0178,Suburbs,University Area,2026-12-03 21:47:00,14.26,296.38,3.0,No
+TRP-0179,Tech Park,University Area,2026-12-03 19:30:00,14.53,306.54,3.0,No
+TRP-0180,Suburbs,Downtown,2026-12-07 07:52:00,7.97,155.91,1.0,No
+TRP-0181,Railway Station,Tech Park,2026-12-12 14:30:00,5.52,129.81,5.0,No
+TRP-0182,Railway Station,University Area,2026-12-10 04:34:00,6.55,128.45,4.0,No
+TRP-0183,University Area,Downtown,2026-12-08 06:30:00,18.62,386.16,5.0,No
+TRP-0184,Tech Park,Mall District,2026-12-06 19:53:00,2.93,91.84,5.0,No
+TRP-0185,Mall District,Tech Park,2026-12-09 04:12:00,20.53,317.25,5.0,No
+TRP-0186,Airport,Downtown,2026-12-05 07:16:00,5.36,133.7,4.0,No
+TRP-0187,Railway Station,University Area,2026-12-12 11:47:00,21.87,367.61,4.0,No
+TRP-0188,Airport,Mall District,2026-12-01 21:11:00,16.57,370.26,5.0,No
+TRP-0189,Downtown,University Area,2026-12-13 21:37:00,13.28,253.98,5.0,No
+TRP-0190,Tech Park,Suburbs,2026-12-12 17:45:00,9.54,0.0,,Yes
+TRP-0191,Airport,Railway Station,2026-12-07 18:43:00,2.91,90.25,5.0,No
+TRP-0192,Airport,Downtown,2026-12-07 08:23:00,7.0,162.39,2.0,No
+TRP-0193,Airport,Tech Park,2026-12-08 08:08:00,14.91,322.9,5.0,No
+TRP-0194,IT Corridor,Suburbs,2026-12-08 19:37:00,6.79,162.46,3.0,No
+TRP-0195,IT Corridor,Suburbs,2026-12-14 18:07:00,15.46,348.79,2.0,No
+TRP-0196,Airport,Suburbs,2026-12-08 18:54:00,4.38,128.99,4.0,No
+TRP-0197,University Area,Airport,2026-12-03 12:16:00,11.9,0.0,,Yes
+TRP-0198,Suburbs,Airport,2026-12-07 08:43:00,11.72,320.5,2.0,No
+TRP-0199,Downtown,Mall District,2026-12-09 19:43:00,15.15,360.53,4.0,No
+TRP-0200,Airport,Suburbs,2026-12-10 17:46:00,10.83,252.93,5.0,No
+TRP-0201,Downtown,Tech Park,2026-12-10 12:31:00,4.86,105.92,5.0,No
+TRP-0202,IT Corridor,University Area,2026-12-11 20:43:00,5.33,112.75,4.0,No
+TRP-0203,Downtown,Suburbs,2026-12-04 20:43:00,9.46,187.6,4.0,No
+TRP-0204,Railway Station,Tech Park,2026-12-11 09:22:00,3.62,103.97,5.0,No
+TRP-0205,Mall District,Suburbs,2026-12-02 19:12:00,9.52,197.55,4.0,No
+TRP-0206,Suburbs,IT Corridor,2026-12-07 08:54:00,4.86,126.26,4.0,No
+TRP-0207,Airport,Tech Park,2026-12-11 08:32:00,15.25,403.21,5.0,No
+TRP-0208,Downtown,Mall District,2026-12-11 20:49:00,3.85,87.31,4.0,No
+TRP-0209,Tech Park,Suburbs,2026-12-13 11:27:00,19.18,305.39,5.0,No
+TRP-0210,Mall District,Downtown,2026-12-08 19:46:00,8.58,194.05,5.0,No
+TRP-0211,IT Corridor,University Area,2026-12-14 21:25:00,8.21,153.5,2.0,No
+TRP-0212,Railway Station,Airport,2026-12-08 21:45:00,16.03,296.32,5.0,No
+TRP-0213,Suburbs,Tech Park,2026-12-12 09:55:00,18.73,361.97,5.0,No
+TRP-0214,Railway Station,IT Corridor,2026-12-13 09:00:00,17.95,410.86,5.0,No
+TRP-0215,Railway Station,Airport,2026-12-07 08:40:00,2.98,92.67,5.0,No
+TRP-0216,Railway Station,IT Corridor,2026-12-01 06:08:00,9.74,176.61,4.0,No
+TRP-0217,Suburbs,Tech Park,2026-12-11 13:44:00,16.22,341.66,4.0,No
+TRP-0218,Downtown,IT Corridor,2026-12-09 20:04:00,4.19,102.36,3.0,No
+TRP-0219,IT Corridor,Downtown,2026-12-04 12:14:00,20.62,404.41,4.0,No
+TRP-0220,Airport,Tech Park,2026-12-12 09:16:00,6.76,197.21,2.0,No
+TRP-0221,University Area,IT Corridor,2026-12-02 08:47:00,20.82,481.65,4.0,No
+TRP-0222,Suburbs,Tech Park,2026-12-09 05:51:00,14.76,295.95,5.0,No
+TRP-0223,Mall District,University Area,2026-12-05 21:06:00,20.0,363.02,5.0,No
+TRP-0224,IT Corridor,Suburbs,2026-12-07 18:37:00,12.41,273.39,3.0,No
+TRP-0225,IT Corridor,Railway Station,2026-12-05 18:57:00,15.96,0.0,,Yes
+TRP-0226,Mall District,Suburbs,2026-12-13 21:00:00,22.18,377.38,4.0,No
+TRP-0227,Airport,Downtown,2026-12-13 23:13:00,19.97,371.89,3.0,No
+TRP-0228,IT Corridor,Downtown,2026-12-09 20:58:00,9.04,187.19,5.0,No
+TRP-0229,Downtown,Tech Park,2026-12-14 08:01:00,12.26,234.69,5.0,No
+TRP-0230,Railway Station,University Area,2026-12-11 11:01:00,3.23,91.92,5.0,No
+TRP-0231,IT Corridor,Mall District,2026-12-04 20:44:00,18.02,302.62,1.0,No
+TRP-0232,Tech Park,Railway Station,2026-12-05 17:57:00,12.99,244.38,4.0,No
+TRP-0233,Mall District,Suburbs,2026-12-05 20:12:00,13.95,234.15,5.0,No
+TRP-0234,Suburbs,IT Corridor,2026-12-10 10:55:00,4.03,50.0,,Yes
+TRP-0235,Tech Park,Suburbs,2026-12-02 07:04:00,13.98,283.27,5.0,No
+TRP-0236,University Area,Mall District,2026-12-05 14:38:00,11.28,208.75,3.0,No
+TRP-0237,Suburbs,IT Corridor,2026-12-06 09:47:00,19.29,383.63,5.0,No
+TRP-0238,IT Corridor,Suburbs,2026-12-13 18:04:00,16.18,388.28,3.0,No
+TRP-0239,IT Corridor,Tech Park,2026-12-04 15:17:00,14.59,282.0,5.0,No
+TRP-0240,IT Corridor,Mall District,2026-12-09 17:40:00,10.5,0.0,,Yes
+TRP-0241,University Area,Tech Park,2026-12-12 08:44:00,17.64,370.11,5.0,No
+TRP-0242,University Area,Tech Park,2026-12-11 13:55:00,14.42,0.0,,Yes
+TRP-0243,Tech Park,Mall District,2026-12-10 20:28:00,21.73,382.21,3.0,No
+TRP-0244,Airport,IT Corridor,2026-12-03 00:05:00,17.09,296.79,3.0,No
+TRP-0245,Downtown,Railway Station,2026-12-11 21:58:00,8.82,185.19,5.0,No
+TRP-0246,Railway Station,Downtown,2026-12-09 08:14:00,19.45,470.92,4.0,No
+TRP-0247,Railway Station,Airport,2026-12-13 09:40:00,22.3,518.25,5.0,No
+TRP-0248,Tech Park,Downtown,2026-12-04 20:19:00,8.36,168.08,5.0,No
+TRP-0249,IT Corridor,Suburbs,2026-12-03 20:34:00,13.31,255.74,5.0,No
+TRP-0250,Mall District,Suburbs,2026-12-12 11:40:00,8.91,161.52,5.0,No
+TRP-0251,Downtown,Airport,2026-12-05 12:03:00,13.45,240.12,3.0,No
+TRP-0252,IT Corridor,Suburbs,2026-12-11 17:53:00,14.01,225.81,2.0,No
+TRP-0253,Railway Station,Mall District,2026-12-04 16:13:00,3.66,100.57,1.0,No
+TRP-0254,Railway Station,IT Corridor,2026-12-07 08:35:00,6.32,162.75,4.0,No
+TRP-0255,Railway Station,Tech Park,2026-12-13 21:52:00,11.89,219.04,2.0,No
+TRP-0256,Suburbs,Tech Park,2026-12-05 10:28:00,15.27,292.41,5.0,No
+TRP-0257,Tech Park,Railway Station,2026-12-10 17:02:00,7.18,0.0,,Yes
+TRP-0258,Downtown,IT Corridor,2026-12-02 11:04:00,20.99,341.61,1.0,No
+TRP-0259,IT Corridor,Downtown,2026-12-12 20:31:00,21.9,439.77,4.0,No
+TRP-0260,Suburbs,Airport,2026-12-14 06:04:00,14.68,294.69,3.0,No
+TRP-0261,Downtown,IT Corridor,2026-12-09 18:42:00,11.79,261.83,5.0,No
+TRP-0262,IT Corridor,Suburbs,2026-12-02 18:01:00,11.62,291.19,2.0,No
+TRP-0263,Mall District,Suburbs,2026-12-06 19:39:00,14.76,358.89,5.0,No
+TRP-0264,Airport,Downtown,2026-12-06 23:32:00,15.89,0.0,,Yes
+TRP-0265,Suburbs,Downtown,2026-12-11 09:45:00,12.76,308.06,5.0,No
+TRP-0266,IT Corridor,University Area,2026-12-04 07:39:00,12.13,208.2,5.0,No
+TRP-0267,Suburbs,Tech Park,2026-12-02 09:02:00,10.61,239.95,2.0,No
+TRP-0268,Downtown,IT Corridor,2026-12-10 10:36:00,2.48,71.87,4.0,No
+TRP-0269,Railway Station,Tech Park,2026-12-11 10:48:00,2.64,78.12,4.0,No
+TRP-0270,Airport,Suburbs,2026-12-11 18:06:00,14.41,372.11,5.0,No
+TRP-0271,Airport,Suburbs,2026-12-08 20:37:00,11.23,242.64,4.0,No
+TRP-0272,Mall District,Airport,2026-12-02 01:59:00,8.78,193.7,4.0,No
+TRP-0273,Airport,Mall District,2026-12-12 07:12:00,7.6,173.51,4.0,No
+TRP-0274,Airport,Suburbs,2026-12-14 20:43:00,12.44,288.96,4.0,No
+TRP-0275,Tech Park,University Area,2026-12-08 19:51:00,5.99,0.0,,Yes
+TRP-0276,Suburbs,Tech Park,2026-12-06 08:42:00,7.55,172.68,5.0,No
+TRP-0277,IT Corridor,Airport,2026-12-10 12:39:00,13.81,262.0,4.0,No
+TRP-0278,Railway Station,Tech Park,2026-12-12 04:33:00,7.04,158.97,5.0,No
+TRP-0279,Tech Park,Downtown,2026-12-02 21:13:00,16.69,351.45,3.0,No
+TRP-0280,Tech Park,Suburbs,2026-12-10 14:49:00,14.65,233.91,4.0,No
+TRP-0281,Airport,Suburbs,2026-12-03 04:56:00,7.76,153.9,3.0,No
+TRP-0282,Suburbs,IT Corridor,2026-12-04 10:25:00,4.02,89.83,5.0,No
+TRP-0283,Mall District,University Area,2026-12-06 23:21:00,13.0,232.99,5.0,No
+TRP-0284,Tech Park,Downtown,2026-12-11 20:50:00,18.57,317.2,3.0,No
+TRP-0285,IT Corridor,Railway Station,2026-12-13 18:59:00,2.89,95.48,4.0,No
+TRP-0286,Suburbs,IT Corridor,2026-12-08 06:51:00,10.61,180.71,4.0,No
+TRP-0287,Airport,University Area,2026-12-14 12:23:00,7.69,193.61,4.0,No
+TRP-0288,Railway Station,IT Corridor,2026-12-11 11:30:00,12.4,212.75,4.0,No
+TRP-0289,IT Corridor,University Area,2026-12-08 19:24:00,18.13,437.66,2.0,No
+TRP-0290,University Area,Tech Park,2026-12-13 08:31:00,7.55,200.82,4.0,No
+TRP-0291,IT Corridor,Tech Park,2026-12-06 05:43:00,18.76,295.23,4.0,No
+TRP-0292,Railway Station,University Area,2026-12-01 07:39:00,20.36,330.69,4.0,No
+TRP-0293,Railway Station,Downtown,2026-12-05 12:43:00,4.31,116.88,5.0,No
+TRP-0294,IT Corridor,Suburbs,2026-12-04 20:28:00,21.07,429.25,4.0,No
+TRP-0295,IT Corridor,Downtown,2026-12-10 11:27:00,20.44,339.42,2.0,No
+TRP-0296,IT Corridor,Railway Station,2026-12-09 17:02:00,4.11,111.96,5.0,No
+TRP-0297,Railway Station,Tech Park,2026-12-07 09:08:00,8.23,169.34,4.0,No
+TRP-0298,Suburbs,Tech Park,2026-12-10 08:23:00,10.08,218.17,5.0,No
+TRP-0299,IT Corridor,University Area,2026-12-01 16:22:00,12.8,271.85,2.0,No
+TRP-0300,Airport,Mall District,2026-12-10 17:25:00,4.08,110.81,5.0,No
+TRP-0301,Mall District,Railway Station,2026-12-01 18:30:00,14.63,339.7,5.0,No
+TRP-0302,Mall District,Downtown,2026-12-01 15:02:00,19.67,370.69,3.0,No
+TRP-0303,IT Corridor,Suburbs,2026-12-13 17:20:00,20.23,0.0,,Yes
+TRP-0304,Tech Park,Suburbs,2026-12-03 17:58:00,8.27,148.44,1.0,No
+TRP-0305,Airport,Downtown,2026-12-13 18:00:00,11.77,286.58,4.0,No
+TRP-0306,IT Corridor,Tech Park,2026-12-12 12:31:00,20.43,0.0,,Yes
+TRP-0307,Suburbs,IT Corridor,2026-12-01 10:10:00,17.71,322.43,2.0,No
+TRP-0308,Mall District,Airport,2026-12-14 11:04:00,7.53,194.59,3.0,No
+TRP-0309,Suburbs,Tech Park,2026-12-02 13:34:00,9.85,212.76,4.0,No
+TRP-0310,Tech Park,Mall District,2026-12-02 19:41:00,3.6,0.0,,Yes
+TRP-0311,IT Corridor,Downtown,2026-12-14 18:17:00,19.16,0.0,,Yes
+TRP-0312,Railway Station,Tech Park,2026-12-08 08:51:00,18.35,385.54,5.0,No
+TRP-0313,IT Corridor,Mall District,2026-12-06 19:09:00,20.19,443.79,2.0,No
+TRP-0314,Railway Station,Tech Park,2026-12-12 10:25:00,8.84,169.19,4.0,No
+TRP-0315,Tech Park,Suburbs,2026-12-01 19:08:00,16.29,0.0,,Yes
+TRP-0316,IT Corridor,Suburbs,2026-12-08 05:00:00,22.24,340.73,2.0,No
+TRP-0317,Tech Park,Suburbs,2026-12-12 18:35:00,14.28,0.0,,Yes
+TRP-0318,Tech Park,Mall District,2026-12-08 15:07:00,18.28,357.49,5.0,No
+TRP-0319,Mall District,IT Corridor,2026-12-03 15:14:00,8.89,200.58,5.0,No
+TRP-0320,University Area,Railway Station,2026-12-07 14:25:00,4.38,99.83,2.0,No
+TRP-0321,Airport,Downtown,2026-12-12 07:55:00,17.74,313.82,5.0,No
+TRP-0322,Tech Park,Downtown,2026-12-02 17:04:00,19.01,366.74,3.0,No
+TRP-0323,Airport,Tech Park,2026-12-13 21:41:00,15.69,314.48,5.0,No
+TRP-0324,Railway Station,Tech Park,2026-12-07 08:09:00,13.8,259.23,4.0,No
+TRP-0325,Downtown,Railway Station,2026-12-11 17:35:00,18.24,343.92,5.0,No
+TRP-0326,Railway Station,Downtown,2026-12-11 09:06:00,15.98,298.94,4.0,No
+TRP-0327,Tech Park,Mall District,2026-12-01 19:44:00,9.07,205.75,4.0,No
+TRP-0328,Suburbs,IT Corridor,2026-12-06 10:31:00,6.12,130.19,4.0,No
+TRP-0329,Downtown,IT Corridor,2026-12-14 07:14:00,18.76,327.81,5.0,No
+TRP-0330,University Area,Airport,2026-12-09 16:06:00,10.36,194.89,5.0,No
+TRP-0331,Mall District,Downtown,2026-12-10 15:31:00,18.83,0.0,,Yes
+TRP-0332,IT Corridor,Suburbs,2026-12-11 19:57:00,21.29,503.63,4.0,No
+TRP-0333,Suburbs,Airport,2026-12-13 11:27:00,4.16,103.86,3.0,No
+TRP-0334,University Area,Downtown,2026-12-01 15:13:00,5.51,126.46,5.0,No
+TRP-0335,University Area,Airport,2026-12-05 07:54:00,20.52,450.06,5.0,No
+TRP-0336,IT Corridor,University Area,2026-12-09 17:38:00,14.09,285.77,1.0,No
+TRP-0337,Airport,Railway Station,2026-12-12 14:30:00,9.1,186.6,4.0,No
+TRP-0338,Suburbs,IT Corridor,2026-12-01 08:58:00,13.23,288.62,5.0,No
+TRP-0339,IT Corridor,Suburbs,2026-12-05 17:17:00,11.61,193.71,4.0,No
+TRP-0340,Mall District,Tech Park,2026-12-02 14:44:00,10.24,175.56,5.0,No
+TRP-0341,Downtown,Downtown,2026-12-03 09:15:00,0.0,50.0,,Yes
+TRP-0342,Airport,Airport,2026-12-04 22:30:00,0.0,75.0,,Yes
+TRP-0343,IT Corridor,Tech Park,2026-12-05 18:10:00,0.0,120.0,2.0,No
+TRP-0344,Suburbs,Suburbs,2026-12-06 08:20:00,0.0,0.0,,Yes
+TRP-0345,Railway Station,Downtown,2026-12-07 14:05:00,0.0,95.0,1.0,No
+TRP-0346,Mall District,Mall District,2026-12-08 19:45:00,0.0,60.0,,Yes
+TRP-0347,Tech Park,IT Corridor,2026-12-09 17:50:00,0.0,110.0,2.0,No
+TRP-0348,University Area,Suburbs,2026-12-10 11:15:00,0.0,45.0,,Yes
+TRP-0349,Airport,Downtown,2026-12-02 23:10:00,2.5,420.0,1.0,No
+TRP-0350,IT Corridor,Mall District,2026-12-03 18:40:00,1.2,240.0,2.0,No
+TRP-0351,Tech Park,Suburbs,2026-12-05 19:15:00,3.0,450.0,1.0,No
+TRP-0352,Downtown,Railway Station,2026-12-06 09:05:00,0.8,190.0,2.0,No
+TRP-0353,Mall District,Airport,2026-12-08 21:25:00,1.5,310.0,1.0,No
+TRP-0354,Suburbs,IT Corridor,2026-12-11 08:50:00,2.0,290.0,2.0,No
+TRP-0355,Railway Station,University Area,2026-12-12 17:30:00,1.0,210.0,1.0,No
+TRP-0356,Airport,Suburbs,2026-12-04 23:55:00,14.5,340.0,4.0,No
+TRP-0357,Mall District,Downtown,2026-12-07 23:50:00,8.2,195.0,5.0,No
+TRP-0358,Downtown,IT Corridor,2026-12-09 23:58:00,11.0,260.0,4.0,No
+TRP-0359,IT Corridor,Suburbs,2026-12-10 18:25:00,4.5,65.0,,Yes
+TRP-0360,Airport,Tech Park,2026-12-13 23:52:00,16.0,390.0,3.0,No

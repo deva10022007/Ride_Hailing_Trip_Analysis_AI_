@@ -1,0 +1,6 @@
+You are a ride-hailing operations analyst.
+Given the trip summary tables below, write a brief operations report covering demand peaks, fare patterns, cancellations, and rider ratings.
+Keep it clear and concise.
+
+DATA TABLES:
+{tables}
