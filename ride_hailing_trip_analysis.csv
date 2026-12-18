@@ -1,0 +1,301 @@
+trip_id,booking_timestamp,day_of_week,pickup_zone,dropoff_zone,vehicle_type,trip_status,distance_km,duration_min,wait_time_min,surge_multiplier,base_fare_usd,total_fare_usd,tip_usd,payment_method,driver_rating,rider_rating,weather_condition
+TRIP-10001,15-11-2026 06:22,Sunday,North Suburbs,North Suburbs,Economy,Completed,1.28,5.7,4.7,1,2.5,5.4,0.81,Corporate Account,4.4,5,Clear
+TRIP-10002,15-11-2026 07:12,Sunday,Central Station,Midtown,EV,Completed,6.17,21.9,6.1,1,3,16.84,3.37,Credit Card,4.6,4.5,Clear
+TRIP-10003,15-11-2026 07:53,Sunday,Tech Park,Central Station,Comfort,Completed,4.47,15.9,2.2,1,3.75,15.8,3.16,Debit Card,4.9,4.4,Clear
+TRIP-10004,15-11-2026 08:05,Sunday,Downtown,Tech Park,Economy,Completed,4.98,17.4,1,1,2.5,12.58,1.89,Credit Card,5,4.8,Clear
+TRIP-10005,15-11-2026 09:56,Sunday,Financial District,North Suburbs,XL,Completed,3.49,9.7,7,1,4.5,14.49,1.45,Credit Card,4.2,4.4,Clear
+TRIP-10006,15-11-2026 10:21,Sunday,Central Station,Tech Park,Economy,Completed,14.66,38,9.2,1,2.5,28.86,5.77,Digital Wallet,4.1,4.8,Cloudy
+TRIP-10007,15-11-2026 12:01,Sunday,Midtown,Tech Park,Comfort,Completed,7.04,17.7,5.5,1,3.75,20.15,3.02,Credit Card,4.8,4.7,Clear
+TRIP-10008,15-11-2026 12:38,Sunday,Downtown,Central Station,Economy,Completed,18.27,43.9,5.3,1,2.5,34.49,6.9,Debit Card,4.5,4.9,Clear
+TRIP-10009,15-11-2026 12:55,Sunday,Airport,Airport,XL,Completed,30.27,68.8,1.4,1.2,4.5,101.99,10.2,Credit Card,4.7,5,Cloudy
+TRIP-10010,15-11-2026 14:31,Sunday,Midtown,North Suburbs,EV,Completed,8.88,19.7,3.8,1,3,19.62,2.94,Digital Wallet,4.3,4.7,Clear
+TRIP-10011,15-11-2026 15:46,Sunday,North Suburbs,Financial District,Economy,Completed,9.94,24.5,9.4,1.3,2.5,26.07,2.61,Digital Wallet,5,4.8,Rain
+TRIP-10012,15-11-2026 15:47,Sunday,University Area,Midtown,Economy,Completed,11.76,24.6,2,1,2.5,22.17,2.22,Credit Card,4.6,5,Clear
+TRIP-10013,15-11-2026 17:01,Sunday,Airport,North Suburbs,EV,Completed,18.54,48.8,1.5,1,3,39.84,5.98,Digital Wallet,4.5,4.8,Clear
+TRIP-10014,15-11-2026 17:42,Sunday,Downtown,Midtown,Economy,Completed,2.92,7.8,5.9,1,2.5,7.81,0,Digital Wallet,5,4.8,Clear
+TRIP-10015,15-11-2026 18:27,Sunday,Central Station,Midtown,Economy,Cancelled by Driver,,,14.5,1,2.5,0,0,Credit Card,,,Clear
+TRIP-10016,15-11-2026 22:38,Sunday,North Suburbs,Airport,Economy,Cancelled by Driver,,,4.5,2,2.5,0,0,Debit Card,,,Clear
+TRIP-10017,16-11-2026 00:50,Monday,Tech Park,Central Station,Comfort,Cancelled by Driver,,,11.7,1,3.75,0,0,Debit Card,,,Cloudy
+TRIP-10018,16-11-2026 03:00,Monday,Airport,Harborfront,Comfort,Completed,22.41,50.9,4.2,1.2,3.75,64.87,9.73,Credit Card,4.6,4.8,Cloudy
+TRIP-10019,16-11-2026 03:49,Monday,South Suburbs,Airport,EV,Completed,20.02,38.6,3.5,1,3,38.83,7.77,Digital Wallet,4,5,Clear
+TRIP-10020,16-11-2026 11:32,Monday,South Suburbs,South Suburbs,Economy,Completed,2.2,9.5,7.3,1,2.5,7.4,0,Debit Card,4.3,4.8,Clear
+TRIP-10021,16-11-2026 13:53,Monday,Tech Park,South Suburbs,Economy,Completed,3.06,7.4,7.5,1,2.5,7.87,0.79,Credit Card,5,5,Clear
+TRIP-10022,16-11-2026 16:39,Monday,Downtown,Tech Park,Economy,Completed,9.52,26.3,4.4,1,2.5,20.02,2,Debit Card,4.7,4.6,Clear
+TRIP-10023,16-11-2026 17:56,Monday,North Suburbs,South Suburbs,XL,Cancelled by Driver,,,8.7,1.7,4.5,0,0,Digital Wallet,,,Rain
+TRIP-10024,16-11-2026 18:13,Monday,Central Station,Financial District,EV,Cancelled by Driver,,,4.8,1,3,0,0,Debit Card,,,Clear
+TRIP-10025,16-11-2026 19:58,Monday,Central Station,North Suburbs,EV,Completed,7.84,25.4,3.7,1.2,3,23.89,4.78,Credit Card,4.2,5,Cloudy
+TRIP-10026,17-11-2026 09:23,Tuesday,Harborfront,Harborfront,XL,Completed,1.39,4.8,3.2,1.5,4.5,13.28,1.33,Digital Wallet,4.8,4.9,Rain
+TRIP-10027,17-11-2026 10:48,Tuesday,Airport,Central Station,Economy,Cancelled by Rider,,,5.5,1,2.5,5,0,Digital Wallet,,,Clear
+TRIP-10028,17-11-2026 11:48,Tuesday,Downtown,Airport,Comfort,Completed,24.45,57.3,4,1.2,3.75,71.11,14.22,Digital Wallet,5,4.9,Clear
+TRIP-10029,17-11-2026 16:23,Tuesday,Harborfront,Harborfront,XL,Completed,4.98,17,4.4,1,4.5,20.02,0,Digital Wallet,4.7,5,Clear
+TRIP-10030,17-11-2026 16:31,Tuesday,South Suburbs,Airport,Economy,Completed,23.88,41,4.9,1.2,2.5,48.25,7.24,Corporate Account,5,4.8,Cloudy
+TRIP-10031,17-11-2026 17:32,Tuesday,University Area,North Suburbs,XL,Completed,8.13,21.6,4.1,1.2,4.5,32.84,6.57,Credit Card,4.6,4.9,Cloudy
+TRIP-10032,17-11-2026 17:51,Tuesday,South Suburbs,Downtown,Economy,Completed,9.41,23.5,3.9,1.4,2.5,26.88,0,Debit Card,4.6,5,Clear
+TRIP-10033,17-11-2026 18:36,Tuesday,Tech Park,Downtown,Premier,Cancelled by Driver,,,11.5,1.6,7,0,0,Debit Card,,,Clear
+TRIP-10034,17-11-2026 19:17,Tuesday,Tech Park,Harborfront,Economy,Completed,10.51,28.8,2.9,1.4,2.5,30.5,4.58,Credit Card,4.6,4.7,Clear
+TRIP-10035,17-11-2026 19:58,Tuesday,University Area,Central Station,EV,Completed,10.91,48.1,6,1.7,3,51.18,7.68,Debit Card,4.3,4.7,Rain
+TRIP-10036,17-11-2026 23:17,Tuesday,Harborfront,North Suburbs,Comfort,Completed,2.61,7.7,2.8,1,3.75,10.23,1.53,Debit Card,5,4.5,Clear
+TRIP-10037,17-11-2026 23:51,Tuesday,Downtown,North Suburbs,XL,Completed,7.59,19.7,3.1,1,4.5,25.66,6.42,Debit Card,4.8,4.6,Cloudy
+TRIP-10038,18-11-2026 01:02,Wednesday,Harborfront,Downtown,EV,Completed,10.01,16,6.9,1,3,19.99,4,Credit Card,5,5,Clear
+TRIP-10039,18-11-2026 08:17,Wednesday,Harborfront,Airport,XL,Completed,29.24,97.5,17,1.9,4.5,179.87,0,Digital Wallet,4.7,5,Rain
+TRIP-10040,18-11-2026 11:02,Wednesday,South Suburbs,Harborfront,XL,Completed,10.38,22.2,2.8,1,4.5,31.55,4.73,Corporate Account,5,4.8,Clear
+TRIP-10041,18-11-2026 11:40,Wednesday,Midtown,Tech Park,Comfort,Completed,9.2,17.3,4.2,1,3.75,23.14,2.31,Credit Card,5,4.4,Clear
+TRIP-10042,18-11-2026 13:32,Wednesday,University Area,Airport,Comfort,Completed,32.07,94.6,16.2,1.3,3.75,108.37,2,Cash,4.6,4.9,Rain
+TRIP-10043,18-11-2026 13:56,Wednesday,Central Station,Financial District,XL,Cancelled by Rider,,,3.8,1,4.5,0,0,Credit Card,,,Clear
+TRIP-10044,18-11-2026 14:57,Wednesday,Central Station,South Suburbs,Economy,Cancelled by Driver,,,7.9,1,2.5,0,0,Credit Card,,,Clear
+TRIP-10045,18-11-2026 16:42,Wednesday,Airport,Tech Park,Comfort,Completed,15.73,31.1,3.8,1,3.75,37.44,7.49,Debit Card,4.9,4.4,Clear
+TRIP-10046,18-11-2026 23:53,Wednesday,Downtown,Harborfront,Economy,Completed,14.41,25.4,2.9,1,2.5,25.42,5.08,Credit Card,4.8,4.7,Clear
+TRIP-10047,19-11-2026 01:32,Thursday,Airport,Airport,Economy,Completed,13.95,37.5,3.4,1.2,2.5,33.5,5.02,Credit Card,4.6,4.1,Clear
+TRIP-10048,19-11-2026 06:43,Thursday,Airport,Harborfront,Comfort,Completed,18.77,40.6,16.8,1.3,3.75,58.73,8.81,Digital Wallet,4.7,4.6,Rain
+TRIP-10049,19-11-2026 08:38,Thursday,University Area,North Suburbs,Economy,Completed,8.17,20.3,15.5,1.2,2.5,20.36,4.07,Corporate Account,4.8,4.9,Cloudy
+TRIP-10050,19-11-2026 11:41,Thursday,University Area,University Area,Comfort,Completed,4.93,10.3,6.3,1,3.75,14.5,0,Credit Card,4.6,4.7,Clear
+TRIP-10051,19-11-2026 15:25,Thursday,Airport,North Suburbs,Economy,Completed,23.98,69.7,3.2,1.2,2.5,57,5.7,Debit Card,5,5,Cloudy
+TRIP-10052,19-11-2026 15:37,Thursday,Harborfront,Downtown,Economy,Completed,13.45,27.9,2.1,1,2.5,24.94,4.99,Credit Card,5,4.1,Clear
+TRIP-10053,19-11-2026 16:52,Thursday,University Area,Midtown,Economy,Completed,12.97,24.2,13.7,1,2.5,23.47,3.52,Digital Wallet,4.1,4.7,Clear
+TRIP-10054,19-11-2026 17:01,Thursday,University Area,Harborfront,Comfort,Completed,9.53,26.2,11.2,1.2,3.75,32.09,4.81,Credit Card,5,4.6,Clear
+TRIP-10055,19-11-2026 17:01,Thursday,Airport,Airport,Economy,Completed,27.6,98,5.9,1.2,2.5,70.49,0,Credit Card,4.8,5,Clear
+TRIP-10056,19-11-2026 17:05,Thursday,South Suburbs,North Suburbs,Comfort,Completed,9.13,31.8,10.9,1.8,3.75,50.61,5.06,Digital Wallet,4.4,4.6,Clear
+TRIP-10057,19-11-2026 18:28,Thursday,University Area,Financial District,Economy,Completed,4.81,23,6.2,1.7,2.5,23.43,4.69,Digital Wallet,4.7,4.8,Rain
+TRIP-10058,19-11-2026 18:39,Thursday,University Area,Tech Park,Comfort,Completed,28,67.2,5,1.2,3.75,81.44,8.14,Credit Card,5,5,Clear
+TRIP-10059,19-11-2026 19:09,Thursday,South Suburbs,Central Station,Economy,Cancelled by Rider,,,4,1.4,2.5,0,0,Debit Card,,,Clear
+TRIP-10060,19-11-2026 21:58,Thursday,Tech Park,Harborfront,Economy,Completed,8.4,15.7,3.4,1,2.5,16.09,2.41,Credit Card,4.3,4.5,Clear
+TRIP-10061,19-11-2026 23:37,Thursday,North Suburbs,Airport,Premier,Completed,24.37,38.5,1.5,1.2,7,109.23,16.38,Digital Wallet,4.8,4.4,Cloudy
+TRIP-10062,20-11-2026 05:51,Friday,Harborfront,South Suburbs,EV,Cancelled by Driver,,,2.6,1,3,0,0,Digital Wallet,,,Clear
+TRIP-10063,20-11-2026 10:42,Friday,Central Station,Central Station,Comfort,Completed,4.45,17.1,1.7,1.3,3.75,21.04,4.21,Digital Wallet,4.4,4.6,Rain
+TRIP-10064,20-11-2026 12:47,Friday,Airport,Harborfront,Economy,Completed,32.23,79.7,2.2,1.3,2.5,77.34,15.47,Digital Wallet,4.1,4.8,Rain
+TRIP-10065,20-11-2026 14:43,Friday,Tech Park,Central Station,Comfort,Completed,5.82,11.6,3.6,1,3.75,16.25,3.25,Credit Card,4.6,4.6,Cloudy
+TRIP-10066,20-11-2026 17:17,Friday,Downtown,Financial District,Comfort,Cancelled by Driver,,,18,1.6,3.75,0,0,Cash,,,Clear
+TRIP-10067,20-11-2026 21:33,Friday,North Suburbs,Harborfront,Comfort,Completed,7.54,21.3,1,1,3.75,22.14,4.43,Digital Wallet,4.7,5,Clear
+TRIP-10068,21-11-2026 10:21,Saturday,North Suburbs,Airport,Comfort,Completed,27.29,41,2.3,1.2,3.75,69.2,0,Credit Card,4.8,4.7,Clear
+TRIP-10069,21-11-2026 10:54,Saturday,Tech Park,South Suburbs,Comfort,Completed,3.18,8.1,2.3,1,3.75,11.2,1.12,Digital Wallet,5,4.4,Clear
+TRIP-10070,21-11-2026 13:25,Saturday,South Suburbs,North Suburbs,EV,Completed,5.96,17,3.3,1,3,15.21,0,Debit Card,4.8,4.4,Cloudy
+TRIP-10071,21-11-2026 13:39,Saturday,University Area,Midtown,Economy,Completed,7.89,20.8,4.4,1.1,2.5,18.45,0,Debit Card,4.5,4.5,Fog
+TRIP-10072,21-11-2026 13:44,Saturday,Financial District,Airport,Economy,Cancelled by Rider,,,3.8,1,2.5,0,0,Credit Card,,,Clear
+TRIP-10073,21-11-2026 15:31,Saturday,Harborfront,Downtown,Comfort,Completed,6,15.4,4.6,1.3,3.75,23.19,2.32,Debit Card,4.5,4.2,Rain
+TRIP-10074,21-11-2026 16:28,Saturday,Downtown,Downtown,Economy,Completed,1.56,4,4.1,1,2.5,5.29,0,Credit Card,5,4.6,Clear
+TRIP-10075,21-11-2026 19:14,Saturday,Financial District,Financial District,EV,Completed,4.04,11.2,11.4,1,3,11.19,0,Credit Card,5,4.6,Cloudy
+TRIP-10076,21-11-2026 20:11,Saturday,Harborfront,Harborfront,Economy,Completed,5.36,13.6,7.9,1.3,2.5,15.68,3.92,Credit Card,5,5,Clear
+TRIP-10077,22-11-2026 01:57,Sunday,Airport,Midtown,Economy,Completed,32.75,93,14.7,1.6,2.5,101.46,0,Credit Card,4.9,5,Rain
+TRIP-10078,22-11-2026 07:27,Sunday,Tech Park,Midtown,EV,Completed,8.63,26.3,4.7,1.3,3,27.5,4.12,Debit Card,4.4,5,Rain
+TRIP-10079,22-11-2026 12:00,Sunday,North Suburbs,North Suburbs,Premier,Completed,2.12,8.5,4.9,1.3,7,22.62,3.39,Credit Card,4.8,5,Rain
+TRIP-10080,22-11-2026 14:39,Sunday,Central Station,Tech Park,Economy,Completed,5.25,11.1,7.5,1,2.5,11.31,0,Digital Wallet,4.9,4.8,Clear
+TRIP-10081,22-11-2026 16:36,Sunday,Midtown,Airport,Economy,Completed,29.24,54,2.1,1.2,2.5,59.55,8.93,Debit Card,4.3,4.5,Clear
+TRIP-10082,22-11-2026 17:27,Sunday,Tech Park,South Suburbs,Economy,Completed,3.71,15.5,13.1,1,2.5,10.64,0,Credit Card,4.7,4.7,Clear
+TRIP-10083,22-11-2026 17:38,Sunday,Financial District,Downtown,Comfort,Completed,5.06,15.4,5.7,1,3.75,16.48,3.3,Digital Wallet,5,4.7,Clear
+TRIP-10084,22-11-2026 18:51,Sunday,Downtown,Tech Park,Economy,Completed,10.75,37.9,9.4,1,2.5,24.34,2.43,Debit Card,4.8,4.8,Clear
+TRIP-10085,23-11-2026 00:01,Monday,Harborfront,North Suburbs,Comfort,Completed,8.53,20,3,1,3.75,23.12,3.47,Digital Wallet,4.6,4.5,Clear
+TRIP-10086,23-11-2026 09:18,Monday,Airport,Tech Park,Economy,Completed,31.2,68.5,6.5,1.2,2.5,66.61,13.32,Debit Card,4.7,4.5,Clear
+TRIP-10087,23-11-2026 10:05,Monday,North Suburbs,Midtown,Economy,Completed,5.31,11.1,1,1,2.5,11.38,1.71,Digital Wallet,4.9,4.9,Cloudy
+TRIP-10088,23-11-2026 10:19,Monday,Central Station,Midtown,Economy,Completed,12.21,27,4.2,1,2.5,23.29,0,Credit Card,4.5,4.7,Clear
+TRIP-10089,23-11-2026 12:48,Monday,Financial District,Airport,XL,Cancelled by Rider,,,3.9,1,4.5,0,0,Digital Wallet,,,Clear
+TRIP-10090,23-11-2026 13:48,Monday,Airport,Central Station,Comfort,Completed,33.55,84,5.3,1,3.75,81.8,0,Cash,5,4.5,Clear
+TRIP-10091,23-11-2026 15:57,Monday,University Area,Harborfront,Economy,Completed,9.57,15.5,1.7,1,2.5,17.38,1.74,Debit Card,5,5,Clear
+TRIP-10092,23-11-2026 19:57,Monday,Downtown,Downtown,Comfort,Completed,2.13,11,6.1,1.2,3.75,12.83,1.28,Debit Card,4.5,5,Clear
+TRIP-10093,24-11-2026 09:59,Tuesday,Central Station,North Suburbs,EV,Completed,4.76,13.2,3.3,1.4,3,17.7,0,Credit Card,4.7,5,Clear
+TRIP-10094,24-11-2026 11:40,Tuesday,Harborfront,Central Station,Premier,Completed,4.93,11,3.7,1,7,25.92,3.89,Credit Card,4.6,5,Cloudy
+TRIP-10095,24-11-2026 13:23,Tuesday,Tech Park,University Area,Premier,Completed,5.12,10.3,6.9,1,7,25.98,5.2,Digital Wallet,4.4,4.9,Clear
+TRIP-10096,24-11-2026 13:50,Tuesday,Financial District,North Suburbs,EV,Completed,9.64,23.8,3.2,1,3,21.71,4.34,Debit Card,4.5,4.9,Clear
+TRIP-10097,24-11-2026 20:16,Tuesday,Financial District,North Suburbs,Premier,Completed,7.22,21.9,2.3,1.7,7,64.92,9.74,Credit Card,4.9,4.6,Rain
+TRIP-10098,24-11-2026 20:16,Tuesday,Tech Park,Downtown,Economy,Completed,6.49,19.9,7.2,1.5,2.5,22.41,3.36,Credit Card,4.4,4.6,Rain
+TRIP-10099,24-11-2026 20:16,Tuesday,North Suburbs,Tech Park,XL,Cancelled by Rider,,,6.2,1,4.5,5,0,Credit Card,,,Clear
+TRIP-10100,24-11-2026 22:35,Tuesday,Tech Park,Airport,EV,Completed,33.54,61.8,2.8,1,3,62.23,9.33,Digital Wallet,5,4.5,Cloudy
+TRIP-10101,25-11-2026 07:11,Wednesday,South Suburbs,North Suburbs,XL,Completed,12.9,42,11.9,1.2,4.5,52.65,5.26,Debit Card,4.9,4.9,Clear
+TRIP-10102,25-11-2026 14:37,Wednesday,Downtown,South Suburbs,EV,Completed,8.94,20.1,6.6,1,3,19.8,0,Cash,4.5,4.7,Clear
+TRIP-10103,25-11-2026 16:50,Wednesday,Tech Park,Financial District,Economy,Cancelled by Driver,,,5.5,1,2.5,0,0,Credit Card,,,Clear
+TRIP-10104,25-11-2026 17:24,Wednesday,Harborfront,South Suburbs,Comfort,Completed,2.9,7.8,9.1,1,3.75,10.68,0,Digital Wallet,4.9,5,Cloudy
+TRIP-10105,25-11-2026 19:13,Wednesday,Financial District,Central Station,XL,Completed,5.6,17.1,12.8,1.8,4.5,38.05,7.61,Credit Card,5,5,Clear
+TRIP-10106,25-11-2026 19:15,Wednesday,Financial District,University Area,Comfort,Completed,8.2,23.4,9,1.6,3.75,38.13,3.81,Credit Card,5,5,Clear
+TRIP-10107,25-11-2026 22:02,Wednesday,Harborfront,Tech Park,XL,Completed,4.23,9.2,3,1,4.5,15.58,1.56,Digital Wallet,5,5,Clear
+TRIP-10108,26-11-2026 07:40,Thursday,Airport,Central Station,Comfort,Completed,22.39,86.2,4.7,1.4,3.75,92.94,0,Digital Wallet,4.3,4.8,Cloudy
+TRIP-10109,26-11-2026 08:25,Thursday,Tech Park,Financial District,Economy,Completed,4.89,14.5,4.2,1,2.5,11.75,2.35,Credit Card,4.5,4.8,Clear
+TRIP-10110,26-11-2026 08:33,Thursday,Harborfront,Downtown,Economy,Completed,3.46,13.3,5.1,1.6,2.5,15.69,2.35,Digital Wallet,4.2,4.4,Clear
+TRIP-10111,26-11-2026 12:00,Thursday,Midtown,South Suburbs,Premier,Completed,6.01,14,6.8,1,7,30.42,2,Cash,5,4.9,Cloudy
+TRIP-10112,26-11-2026 13:57,Thursday,Central Station,Financial District,XL,Completed,15.36,26,2.1,1,4.5,41.78,6.27,Credit Card,5,4.7,Clear
+TRIP-10113,26-11-2026 14:05,Thursday,North Suburbs,University Area,XL,Completed,2.91,8.2,3.1,1,4.5,12.87,0,Digital Wallet,4.6,4.9,Clear
+TRIP-10114,26-11-2026 19:43,Thursday,Harborfront,South Suburbs,EV,Completed,13.67,35.4,2.4,1.6,3,48,4.8,Credit Card,4.8,5,Clear
+TRIP-10115,26-11-2026 22:35,Thursday,Harborfront,South Suburbs,Economy,Completed,4.29,12.5,1.3,1,2.5,10.56,0,Credit Card,5,4.7,Clear
+TRIP-10116,26-11-2026 22:38,Thursday,Financial District,Tech Park,Economy,Completed,2.93,8,6.4,1,2.5,7.87,0.79,Digital Wallet,4.5,5,Cloudy
+TRIP-10117,26-11-2026 23:44,Thursday,Airport,University Area,Economy,Completed,32.36,75,2.8,1.1,2.5,64.31,6.43,Digital Wallet,4.8,4.5,Fog
+TRIP-10118,27-11-2026 06:06,Friday,Midtown,University Area,EV,Completed,4.09,14.8,1.5,1,3,12.26,1.84,Credit Card,4.9,4.8,Clear
+TRIP-10119,27-11-2026 08:07,Friday,Airport,North Suburbs,Economy,Completed,26.9,108.4,6.8,2.1,2.5,127.12,19.07,Credit Card,4.9,4.5,Rain
+TRIP-10120,27-11-2026 08:23,Friday,Tech Park,Airport,Comfort,Completed,12.87,36.7,15.9,1.8,3.75,63.46,0,Corporate Account,5,4.9,Clear
+TRIP-10121,27-11-2026 17:00,Friday,North Suburbs,University Area,EV,Completed,4.48,12.5,14.5,1.4,3,16.94,1.69,Credit Card,4.8,5,Clear
+TRIP-10122,27-11-2026 18:19,Friday,Central Station,South Suburbs,Economy,Cancelled by Driver,,,2,1.4,2.5,0,0,Digital Wallet,,,Clear
+TRIP-10123,27-11-2026 19:05,Friday,Airport,Tech Park,Comfort,Completed,17.63,68.9,1.7,1.4,3.75,74.8,0,Debit Card,5,5,Clear
+TRIP-10124,27-11-2026 20:37,Friday,North Suburbs,North Suburbs,EV,Completed,2.4,11.8,8.6,1.2,3,11.16,0,Credit Card,4.6,5,Cloudy
+TRIP-10125,27-11-2026 20:38,Friday,South Suburbs,Tech Park,EV,Completed,11.19,32.8,8.7,1.3,3,34.02,0,Debit Card,4.5,4.8,Rain
+TRIP-10126,28-11-2026 08:00,Saturday,Financial District,North Suburbs,Economy,Completed,10.69,25.7,14.2,1,2.5,21.22,0,Digital Wallet,4.6,5,Clear
+TRIP-10127,28-11-2026 09:36,Saturday,North Suburbs,Airport,Economy,Completed,31.93,96,9,1,2.5,63.22,0,Credit Card,4.6,4.8,Clear
+TRIP-10128,28-11-2026 11:26,Saturday,University Area,Tech Park,Economy,Completed,24.61,45.8,4,1,2.5,42.25,6.34,Credit Card,4.4,5,Cloudy
+TRIP-10129,28-11-2026 17:37,Saturday,Financial District,University Area,EV,Completed,7.29,23.3,2.5,1,3,18.64,2.8,Digital Wallet,4.2,4.6,Clear
+TRIP-10130,28-11-2026 18:51,Saturday,North Suburbs,North Suburbs,XL,Cancelled by Rider,,,5.3,1,4.5,5,0,Digital Wallet,,,Clear
+TRIP-10131,29-11-2026 03:45,Sunday,Harborfront,Downtown,Economy,Completed,8.03,20.1,6.6,1,2.5,16.76,2,Cash,5,4.9,Clear
+TRIP-10132,29-11-2026 12:01,Sunday,Harborfront,Central Station,Comfort,Completed,8.25,17.8,3.5,1,3.75,21.94,0,Credit Card,5,4.7,Clear
+TRIP-10133,29-11-2026 12:21,Sunday,University Area,Midtown,Economy,Completed,13.62,22.8,3.7,1,2.5,23.86,4.77,Credit Card,4.9,4.4,Clear
+TRIP-10134,29-11-2026 13:33,Sunday,Financial District,Airport,Economy,Completed,15.01,30,6,1.2,2.5,32.71,3.27,Digital Wallet,4.4,4.5,Cloudy
+TRIP-10135,29-11-2026 15:04,Sunday,Central Station,North Suburbs,Economy,Completed,7.56,24.2,13.6,1.3,2.5,22.42,0,Credit Card,4.5,4.4,Rain
+TRIP-10136,29-11-2026 15:42,Sunday,North Suburbs,Downtown,Economy,Completed,7.08,17.5,1.6,1,2.5,15.02,2.25,Digital Wallet,4.8,4.5,Clear
+TRIP-10137,29-11-2026 17:51,Sunday,Downtown,Central Station,Economy,Completed,3.98,15.5,10.3,1.3,2.5,14.24,1.42,Digital Wallet,4.6,4.6,Rain
+TRIP-10138,29-11-2026 18:00,Sunday,Harborfront,University Area,Comfort,Cancelled by Rider,,,8.3,1.1,3.75,5,0,Debit Card,,,Fog
+TRIP-10139,29-11-2026 18:39,Sunday,Downtown,South Suburbs,EV,Completed,6.69,20.8,4,1,3,17.19,1.72,Credit Card,4.8,4.9,Clear
+TRIP-10140,29-11-2026 19:35,Sunday,North Suburbs,Harborfront,Economy,Completed,4.41,11,2.2,1,2.5,10.32,1.55,Digital Wallet,5,4.6,Cloudy
+TRIP-10141,29-11-2026 20:23,Sunday,Harborfront,Harborfront,Comfort,Completed,5.28,14,1.2,1.3,3.75,21.2,5,Cash,4.5,4.9,Cloudy
+TRIP-10142,29-11-2026 23:01,Sunday,Tech Park,North Suburbs,Economy,Cancelled by Driver,,,5.2,1.5,2.5,0,0,Credit Card,,,Clear
+TRIP-10143,30-11-2026 05:50,Monday,Financial District,Tech Park,Comfort,Completed,11.62,29,5,1,3.75,30.75,0,Corporate Account,4.8,4.6,Clear
+TRIP-10144,30-11-2026 06:27,Monday,Downtown,University Area,Premier,Completed,4.13,12.4,8.5,1.1,7,27.24,6.81,Credit Card,4.5,5,Fog
+TRIP-10145,30-11-2026 08:44,Monday,Harborfront,University Area,Economy,Completed,12,28.6,6.9,1,2.5,23.45,0,Cash,4.6,4.8,Clear
+TRIP-10146,30-11-2026 11:46,Monday,Midtown,Financial District,Economy,Completed,5.17,13.7,2.7,1,2.5,11.87,3,Cash,5,4.8,Clear
+TRIP-10147,30-11-2026 12:12,Monday,Downtown,Airport,Premier,Cancelled by Rider,,,5.7,1,7,5,0,Digital Wallet,,,Clear
+TRIP-10148,30-11-2026 15:22,Monday,Midtown,Financial District,Economy,Cancelled by Driver,,,4.5,1,2.5,0,0,Credit Card,,,Clear
+TRIP-10149,30-11-2026 18:46,Monday,University Area,Central Station,Comfort,Cancelled by Rider,,,4.6,1.2,3.75,5,0,Debit Card,,,Clear
+TRIP-10150,30-11-2026 19:35,Monday,South Suburbs,Midtown,XL,Completed,7.34,24.9,1.6,1.2,4.5,32.77,0,Debit Card,4.8,5,Clear
+TRIP-10151,30-11-2026 21:11,Monday,Tech Park,Central Station,EV,Completed,14.4,28.8,2.4,1,3,29.06,2.91,Debit Card,4.7,5,Clear
+TRIP-10152,30-11-2026 21:23,Monday,University Area,Harborfront,Economy,Completed,4.21,14.7,2.3,1,2.5,11.02,2.76,Digital Wallet,5,4.5,Clear
+TRIP-10153,30-11-2026 23:59,Monday,Harborfront,University Area,EV,Completed,11.07,28.1,2.6,1,3,24.71,0,Cash,5,4.6,Cloudy
+TRIP-10154,01-12-2026 04:43,Tuesday,North Suburbs,University Area,Economy,Completed,2.82,7.4,4.3,1,2.5,7.59,1.9,Digital Wallet,4.5,4.9,Clear
+TRIP-10155,01-12-2026 08:25,Tuesday,University Area,North Suburbs,EV,Completed,6.69,16.6,2,1.8,3,28.82,0,Credit Card,4.6,5,Cloudy
+TRIP-10156,01-12-2026 08:37,Tuesday,Airport,Harborfront,Economy,Cancelled by Rider,,,10,2,2.5,5,0,Credit Card,,,Clear
+TRIP-10157,01-12-2026 09:01,Tuesday,Downtown,Downtown,Economy,Completed,4.81,21.1,9.4,1.4,2.5,18.63,4.66,Debit Card,4.3,4.7,Clear
+TRIP-10158,01-12-2026 09:39,Tuesday,Tech Park,North Suburbs,Comfort,Completed,9.31,28.9,8.2,1.3,3.75,35.57,0,Credit Card,4.4,4.5,Fog
+TRIP-10159,01-12-2026 09:47,Tuesday,Central Station,North Suburbs,Comfort,Completed,8.53,22,10.9,1.4,3.75,33.35,5,Credit Card,4.5,4.5,Cloudy
+TRIP-10160,01-12-2026 10:47,Tuesday,Downtown,North Suburbs,Economy,Completed,2.89,9.9,2.6,1,2.5,8.3,2.08,Digital Wallet,5,5,Cloudy
+TRIP-10161,01-12-2026 16:00,Tuesday,South Suburbs,South Suburbs,Economy,Cancelled by Driver,,,1.9,1,2.5,0,0,Credit Card,,,Cloudy
+TRIP-10162,01-12-2026 18:30,Tuesday,Midtown,Midtown,Economy,Completed,3.02,12.1,2.5,1.3,2.5,11.7,0,Credit Card,4.8,4.4,Fog
+TRIP-10163,01-12-2026 18:35,Tuesday,Airport,Central Station,Comfort,Completed,25.72,71.5,5,1.1,3.75,72.68,0,Digital Wallet,4.8,5,Fog
+TRIP-10164,01-12-2026 19:23,Tuesday,North Suburbs,Harborfront,Comfort,Completed,3.62,8.4,9.8,1,3.75,11.94,1.79,Credit Card,4.9,4.4,Clear
+TRIP-10165,01-12-2026 22:03,Tuesday,Downtown,Downtown,Economy,Completed,4.32,12.7,12.2,1.3,2.5,13.84,0,Digital Wallet,4.8,5,Rain
+TRIP-10166,02-12-2026 06:46,Wednesday,North Suburbs,Airport,Economy,Completed,24.97,48.5,2.9,1,2.5,43.34,0,Cash,4.3,4.7,Cloudy
+TRIP-10167,02-12-2026 09:36,Wednesday,Downtown,University Area,XL,Completed,18.87,51,6.3,1,4.5,57.92,0,Credit Card,4.7,5,Cloudy
+TRIP-10168,02-12-2026 14:57,Wednesday,Central Station,Tech Park,Comfort,Completed,10.76,22.6,5.3,1,3.75,27.26,0,Debit Card,4.7,5,Cloudy
+TRIP-10169,02-12-2026 15:34,Wednesday,Harborfront,Airport,EV,Completed,21.74,41.1,3.2,1,3,41.68,0,Digital Wallet,4.6,5,Clear
+TRIP-10170,02-12-2026 17:28,Wednesday,Midtown,Harborfront,Economy,Completed,4.25,10.1,9.6,1.2,2.5,11.9,1.78,Digital Wallet,5,5,Clear
+TRIP-10171,03-12-2026 01:36,Thursday,Financial District,Tech Park,Economy,Completed,2.97,9.6,4.2,1,2.5,8.32,1.66,Credit Card,5,4.7,Clear
+TRIP-10172,03-12-2026 07:06,Thursday,University Area,Financial District,Comfort,Completed,6.31,20.7,7.9,1,3.75,20.14,4.03,Credit Card,4.7,5,Clear
+TRIP-10173,03-12-2026 07:10,Thursday,Tech Park,Harborfront,Economy,Completed,16.66,41.3,3,1.2,2.5,38.38,5.76,Digital Wallet,4.6,5,Clear
+TRIP-10174,03-12-2026 09:23,Thursday,North Suburbs,Downtown,Economy,Completed,4.55,16.4,6.5,1.6,2.5,18.93,0,Debit Card,4.5,4.6,Clear
+TRIP-10175,03-12-2026 09:24,Thursday,North Suburbs,Central Station,Comfort,Completed,9.15,26.1,15.2,1.2,3.75,31.38,6.28,Digital Wallet,5,5,Clear
+TRIP-10176,03-12-2026 11:51,Thursday,Downtown,University Area,Economy,Cancelled by Rider,,,1.8,1,2.5,0,0,Credit Card,,,Clear
+TRIP-10177,03-12-2026 12:11,Thursday,South Suburbs,Midtown,Comfort,Completed,28,51.7,5.9,1,3.75,62.45,0,Credit Card,4.4,5,Clear
+TRIP-10178,03-12-2026 13:02,Thursday,Harborfront,North Suburbs,XL,Completed,8.88,15.8,4.3,1,4.5,26.36,0,Credit Card,4.7,5,Clear
+TRIP-10179,03-12-2026 17:32,Thursday,Tech Park,Airport,Economy,Completed,13.63,51.5,3.8,1.7,2.5,52.78,5.28,Credit Card,4.4,4.6,Rain
+TRIP-10180,03-12-2026 18:25,Thursday,North Suburbs,Central Station,Economy,Completed,12.58,32.2,11.4,1.4,2.5,35.02,0,Digital Wallet,5,5,Clear
+TRIP-10181,03-12-2026 19:01,Thursday,Harborfront,Financial District,EV,Completed,16.05,42.1,5.6,1.4,3,48.79,0,Debit Card,4.8,4.8,Clear
+TRIP-10182,03-12-2026 21:26,Thursday,Midtown,Downtown,Economy,Completed,9.27,22.8,5.5,1,2.5,18.86,2.83,Digital Wallet,5,4.3,Cloudy
+TRIP-10183,03-12-2026 21:59,Thursday,Harborfront,Central Station,Comfort,Completed,11.86,38.4,9.4,1.3,3.75,44.7,1,Cash,4.8,5,Rain
+TRIP-10184,04-12-2026 06:46,Friday,North Suburbs,Harborfront,Economy,Completed,4.52,15.6,2.1,1.3,2.5,15.08,0,Digital Wallet,5,5,Rain
+TRIP-10185,04-12-2026 09:06,Friday,Financial District,South Suburbs,Premier,Completed,5.59,19.7,3.9,1.4,7,45.91,9.18,Debit Card,5,4.9,Cloudy
+TRIP-10186,04-12-2026 09:38,Friday,North Suburbs,Harborfront,XL,Completed,10.53,49.9,3.8,1.9,4.5,81.49,8.15,Credit Card,5,5,Rain
+TRIP-10187,04-12-2026 12:57,Friday,Midtown,Tech Park,Premier,Completed,6.46,13,1.8,1,7,30.95,3.1,Credit Card,4.4,5,Clear
+TRIP-10188,04-12-2026 14:33,Friday,North Suburbs,Central Station,Comfort,Completed,13.46,24.2,5,1,3.75,31.74,4.76,Credit Card,5,4.7,Cloudy
+TRIP-10189,04-12-2026 17:47,Friday,Harborfront,Financial District,Comfort,Completed,15.54,54.4,12.8,1.5,3.75,67.98,6.8,Credit Card,4.8,5,Rain
+TRIP-10190,04-12-2026 17:51,Friday,Airport,South Suburbs,XL,Completed,28.45,64.3,5.9,1.4,4.5,112.01,0,Cash,4.8,4.8,Clear
+TRIP-10191,04-12-2026 21:10,Friday,Downtown,Airport,Economy,Completed,33.14,65.8,2.6,1.2,2.5,68.47,6.85,Digital Wallet,4.9,4.5,Cloudy
+TRIP-10192,05-12-2026 04:20,Saturday,North Suburbs,Airport,XL,Cancelled by Rider,,,2.1,1,4.5,0,0,Digital Wallet,,,Clear
+TRIP-10193,05-12-2026 11:42,Saturday,South Suburbs,Central Station,Economy,Cancelled by Driver,,,3.5,1,2.5,0,0,Credit Card,,,Cloudy
+TRIP-10194,05-12-2026 14:17,Saturday,Financial District,University Area,XL,Completed,6.92,22.5,8,1,4.5,25.61,5.12,Corporate Account,4.7,4.6,Cloudy
+TRIP-10195,05-12-2026 16:04,Saturday,Airport,South Suburbs,Economy,Completed,18.59,43.2,1,1,2.5,34.68,0,Digital Wallet,4.6,5,Clear
+TRIP-10196,05-12-2026 17:23,Saturday,Financial District,University Area,Economy,Cancelled by Driver,,,2.2,1.3,2.5,0,0,Debit Card,,,Rain
+TRIP-10197,05-12-2026 17:52,Saturday,Central Station,South Suburbs,Economy,Completed,9.03,35.4,2.3,1.3,2.5,28.25,0,Digital Wallet,4.8,4.8,Rain
+TRIP-10198,05-12-2026 18:02,Saturday,Downtown,South Suburbs,Premier,Completed,3.45,12.7,2.7,1,7,23.24,3.49,Digital Wallet,4.8,4.5,Clear
+TRIP-10199,05-12-2026 18:08,Saturday,Harborfront,Central Station,Economy,Completed,18.86,57.4,5.1,1,2.5,38.54,3.85,Digital Wallet,4.6,4.3,Clear
+TRIP-10200,05-12-2026 19:22,Saturday,Harborfront,Central Station,Economy,Completed,18.07,67,15.4,1.1,2.5,44.03,4.4,Credit Card,4.5,4.9,Fog
+TRIP-10201,05-12-2026 21:50,Saturday,North Suburbs,Central Station,Economy,Cancelled by Driver,,,2.6,1,2.5,0,0,Credit Card,,,Clear
+TRIP-10202,06-12-2026 04:28,Sunday,Central Station,Harborfront,EV,Completed,9.83,24.5,6.6,1,3,22.15,0,Cash,5,4.9,Clear
+TRIP-10203,06-12-2026 05:23,Sunday,Financial District,South Suburbs,Comfort,Completed,3.58,10.9,1,1,3.75,12.76,0,Digital Wallet,4.6,4.5,Cloudy
+TRIP-10204,06-12-2026 09:55,Sunday,South Suburbs,Central Station,Economy,Completed,5.29,16.2,2.9,1,2.5,12.63,1,Cash,4.9,5,Clear
+TRIP-10205,06-12-2026 18:02,Sunday,University Area,University Area,Economy,Completed,4.53,19,4.1,1,2.5,12.46,0,Credit Card,4.5,5,Cloudy
+TRIP-10206,06-12-2026 18:03,Sunday,Downtown,Harborfront,Comfort,Completed,5.65,22.5,11,1,3.75,19.82,0,Credit Card,5,5,Clear
+TRIP-10207,06-12-2026 19:58,Sunday,South Suburbs,Central Station,Economy,Completed,15.07,44.5,5.6,1,2.5,30.96,7.74,Credit Card,4.9,4.9,Clear
+TRIP-10208,07-12-2026 04:11,Monday,Downtown,North Suburbs,Comfort,Cancelled by Driver,,,2,1,3.75,0,0,Debit Card,,,Clear
+TRIP-10209,07-12-2026 06:07,Monday,Financial District,Midtown,EV,Completed,5.3,12.5,7,1,3,13.12,1.31,Digital Wallet,4.7,4.7,Cloudy
+TRIP-10210,07-12-2026 07:03,Monday,Financial District,North Suburbs,Economy,Cancelled by Driver,,,2.1,1.4,2.5,0,0,Credit Card,,,Clear
+TRIP-10211,07-12-2026 07:30,Monday,Harborfront,Airport,Economy,Completed,32.71,74.7,2.9,1.8,2.5,105.82,21.16,Credit Card,4.6,5,Clear
+TRIP-10212,07-12-2026 09:02,Monday,South Suburbs,Airport,XL,Completed,19.53,70,2.5,1.7,4.5,113.35,0,Credit Card,4.9,5,Rain
+TRIP-10213,07-12-2026 15:46,Monday,North Suburbs,Midtown,Economy,Completed,7.83,17.2,6.8,1,2.5,15.8,3.16,Digital Wallet,5,5,Clear
+TRIP-10214,07-12-2026 16:39,Monday,Tech Park,Central Station,Economy,Completed,9.76,20.1,5.3,1,2.5,18.75,4.69,Credit Card,5,5,Clear
+TRIP-10215,07-12-2026 18:10,Monday,Tech Park,South Suburbs,Economy,Completed,4.6,13.1,1,1.6,2.5,17.7,0,Credit Card,4.3,5,Clear
+TRIP-10216,07-12-2026 18:24,Monday,Midtown,North Suburbs,XL,Completed,9.31,35.7,3.7,1.6,4.5,56.12,5.61,Credit Card,4.8,5,Cloudy
+TRIP-10217,07-12-2026 18:50,Monday,Central Station,North Suburbs,EV,Cancelled by Rider,,,4.8,1,3,5,0,Credit Card,,,Cloudy
+TRIP-10218,07-12-2026 21:38,Monday,Midtown,Financial District,Economy,Cancelled by Rider,,,2.2,1,2.5,0,0,Digital Wallet,,,Cloudy
+TRIP-10219,07-12-2026 22:27,Monday,South Suburbs,South Suburbs,Comfort,Completed,5.24,16.2,7.3,1,3.75,17.02,1.7,Credit Card,5,5,Cloudy
+TRIP-10220,08-12-2026 07:01,Tuesday,North Suburbs,Midtown,Comfort,Completed,7.8,19.2,4.1,1.2,3.75,26.14,2.61,Credit Card,4.3,5,Clear
+TRIP-10221,08-12-2026 07:02,Tuesday,South Suburbs,Central Station,Economy,Completed,3.89,11.1,3.7,1.2,2.5,11.7,0,Credit Card,4.1,4.9,Clear
+TRIP-10222,08-12-2026 11:59,Tuesday,North Suburbs,Midtown,XL,Completed,6.53,15.3,3,1,4.5,22.05,5.51,Digital Wallet,4.8,4.8,Clear
+TRIP-10223,08-12-2026 12:07,Tuesday,Harborfront,Tech Park,Economy,Completed,5.01,8.6,5.1,1,2.5,10.41,1.56,Debit Card,5,5,Cloudy
+TRIP-10224,08-12-2026 15:05,Tuesday,Downtown,Harborfront,Economy,Completed,8.19,19.3,7.6,1,2.5,16.74,2,Cash,4.4,4.5,Clear
+TRIP-10225,08-12-2026 15:07,Tuesday,Harborfront,Harborfront,Comfort,Completed,4.79,8.6,8.4,1,3.75,13.71,0,Credit Card,4.6,4.8,Cloudy
+TRIP-10226,08-12-2026 17:06,Tuesday,Downtown,Tech Park,Economy,Completed,12.84,39.6,3.2,1,2.5,27.17,4.08,Digital Wallet,5,4.5,Clear
+TRIP-10227,08-12-2026 20:16,Tuesday,Central Station,South Suburbs,Economy,Completed,6.23,20.4,2.1,1,2.5,14.76,0,Credit Card,4.3,5,Clear
+TRIP-10228,08-12-2026 20:58,Tuesday,South Suburbs,Midtown,Comfort,Completed,6.78,28.9,15.7,1.7,3.75,40.28,8.06,Debit Card,5,4.9,Rain
+TRIP-10229,08-12-2026 21:51,Tuesday,Financial District,Airport,Economy,Completed,17.72,31.6,9.7,1,2.5,30.78,3.08,Credit Card,4.5,4.7,Cloudy
+TRIP-10230,08-12-2026 21:54,Tuesday,North Suburbs,Financial District,Comfort,Completed,9.63,27.7,1.6,1.3,3.75,35.63,0,Digital Wallet,4.6,5,Rain
+TRIP-10231,09-12-2026 04:50,Wednesday,Tech Park,University Area,EV,Completed,25.14,69.4,11,1,3,53.86,0,Digital Wallet,4.8,5,Clear
+TRIP-10232,09-12-2026 07:52,Wednesday,Downtown,Downtown,Comfort,Completed,3.4,14.1,18,1.4,3.75,19.06,0,Digital Wallet,4.5,4.7,Clear
+TRIP-10233,09-12-2026 08:30,Wednesday,Midtown,Midtown,Economy,Completed,2.67,11.1,10.1,1,2.5,8.35,0.84,Debit Card,4.9,4.7,Cloudy
+TRIP-10234,09-12-2026 09:21,Wednesday,Harborfront,Airport,XL,Completed,29.72,86.1,5.2,1.6,4.5,145.52,21.83,Debit Card,5,4.2,Clear
+TRIP-10235,09-12-2026 10:36,Wednesday,University Area,Airport,Economy,Completed,18.77,39.2,9.1,1.3,2.5,44.05,1,Cash,5,5,Rain
+TRIP-10236,09-12-2026 10:58,Wednesday,University Area,Financial District,Economy,Completed,7.06,18.6,2.1,1,2.5,15.27,2.29,Digital Wallet,3.8,4.5,Clear
+TRIP-10237,09-12-2026 11:27,Wednesday,Downtown,University Area,EV,Completed,10.33,28.8,1.7,1,3,23.98,2.4,Credit Card,5,4.4,Clear
+TRIP-10238,09-12-2026 12:53,Wednesday,Harborfront,Central Station,Economy,Cancelled by Driver,,,9.4,1,2.5,0,0,Credit Card,,,Clear
+TRIP-10239,09-12-2026 15:23,Wednesday,Central Station,North Suburbs,XL,Completed,12.91,27.9,2.6,1.1,4.5,42.08,4.21,Digital Wallet,4.9,4.6,Fog
+TRIP-10240,09-12-2026 20:24,Wednesday,Tech Park,University Area,Comfort,Completed,13.41,46.3,5.3,1.4,3.75,55.16,5.52,Digital Wallet,5,4.5,Cloudy
+TRIP-10241,09-12-2026 21:19,Wednesday,North Suburbs,Tech Park,Economy,Completed,4.13,10.6,1.8,1,2.5,9.9,2.48,Digital Wallet,4.5,4.8,Clear
+TRIP-10242,09-12-2026 22:49,Wednesday,Midtown,Midtown,EV,Completed,5.06,10.7,1.7,1,3,12.32,1.85,Digital Wallet,5,5,Clear
+TRIP-10243,10-12-2026 02:51,Thursday,Financial District,Harborfront,EV,Completed,8.81,16.8,1.3,1,3,18.72,1.87,Credit Card,4.8,4.8,Cloudy
+TRIP-10244,10-12-2026 05:30,Thursday,Downtown,South Suburbs,Economy,Completed,9.35,20.2,4.9,1,2.5,18.3,0,Cash,4.8,4.5,Clear
+TRIP-10245,10-12-2026 09:13,Thursday,Downtown,Tech Park,Economy,Completed,17.65,50.6,5.3,1,2.5,35.45,0,Digital Wallet,4.4,4.9,Clear
+TRIP-10246,10-12-2026 11:36,Thursday,Harborfront,Midtown,Economy,Completed,6.34,18.9,4.3,1,2.5,14.52,0,Digital Wallet,4.5,4.8,Cloudy
+TRIP-10247,10-12-2026 15:55,Thursday,Airport,Harborfront,Economy,Completed,25.04,61.7,2.4,1,2.5,46.72,9.34,Credit Card,5,4.9,Clear
+TRIP-10248,10-12-2026 16:21,Thursday,Financial District,University Area,Economy,Completed,8.8,22.6,10.8,1.3,2.5,23.75,4.75,Debit Card,4.8,4.8,Rain
+TRIP-10249,10-12-2026 17:52,Thursday,Downtown,Midtown,Premier,Cancelled by Driver,,,4.8,1.4,7,0,0,Credit Card,,,Clear
+TRIP-10250,10-12-2026 18:33,Thursday,Harborfront,Midtown,Comfort,Completed,5.34,24.9,12.1,1.3,3.75,26.27,3.94,Corporate Account,5,4.7,Rain
+TRIP-10251,10-12-2026 19:13,Thursday,Tech Park,South Suburbs,XL,Completed,8.84,28.7,4.8,1.2,4.5,37.74,5.66,Credit Card,5,4.9,Clear
+TRIP-10252,10-12-2026 19:56,Thursday,Harborfront,South Suburbs,Comfort,Completed,13.55,45.1,10.3,1.2,3.75,47.02,7.05,Corporate Account,5,4.9,Clear
+TRIP-10253,10-12-2026 22:22,Thursday,Midtown,South Suburbs,Economy,Completed,10.03,24.7,9.8,1,2.5,20.21,5.05,Credit Card,4.3,4.7,Cloudy
+TRIP-10254,10-12-2026 23:51,Thursday,Midtown,Financial District,Economy,Completed,5.57,11.6,5.6,1,2.5,11.81,2.36,Credit Card,4.7,4.8,Clear
+TRIP-10255,11-12-2026 09:37,Friday,Downtown,Midtown,XL,Completed,7.6,31.5,9.3,1.3,4.5,39.52,9.88,Credit Card,4.4,4.9,Rain
+TRIP-10256,11-12-2026 10:31,Friday,Airport,Airport,Comfort,Completed,26.37,48.2,4.3,1,3.75,58.86,14.72,Credit Card,4.9,4.8,Clear
+TRIP-10257,11-12-2026 12:54,Friday,South Suburbs,University Area,Economy,Cancelled by Rider,,,5.4,1,2.5,5,0,Debit Card,,,Clear
+TRIP-10258,11-12-2026 16:14,Friday,Airport,Harborfront,Comfort,Completed,25.47,87.1,5,1.5,3.75,106.75,21.35,Credit Card,5,5,Rain
+TRIP-10259,11-12-2026 16:34,Friday,Downtown,Tech Park,Comfort,Cancelled by Rider,,,1.9,1,3.75,0,0,Credit Card,,,Clear
+TRIP-10260,11-12-2026 19:11,Friday,Tech Park,Central Station,Comfort,Completed,4.69,19.4,6.8,1.8,3.75,31.21,6.24,Digital Wallet,4.6,4.5,Clear
+TRIP-10261,11-12-2026 20:12,Friday,South Suburbs,South Suburbs,Comfort,Completed,1.5,5.8,2.2,1.3,3.75,10.34,1.03,Credit Card,5,4.8,Rain
+TRIP-10262,12-12-2026 05:36,Saturday,Harborfront,University Area,Comfort,Completed,5.94,15,3.6,1,3.75,17.61,2.64,Debit Card,4.6,4.3,Cloudy
+TRIP-10263,12-12-2026 06:34,Saturday,North Suburbs,North Suburbs,Economy,Completed,1.59,5.4,3.8,1,2.5,5.68,0.57,Corporate Account,5,4.8,Clear
+TRIP-10264,12-12-2026 09:12,Saturday,Financial District,Harborfront,Economy,Completed,12.15,37.9,6.1,1.3,2.5,33.73,5.06,Digital Wallet,4.6,4.6,Rain
+TRIP-10265,12-12-2026 09:28,Saturday,Central Station,South Suburbs,Economy,Completed,7.99,21.6,3.2,1,2.5,17.09,2.56,Digital Wallet,4.7,4.8,Clear
+TRIP-10266,12-12-2026 10:41,Saturday,Harborfront,Financial District,Comfort,Completed,3.27,9,13.7,1,3.75,11.64,1.75,Debit Card,5,4.7,Cloudy
+TRIP-10267,12-12-2026 11:57,Saturday,Harborfront,University Area,Economy,Cancelled by Rider,,,4,1.3,2.5,0,0,Credit Card,,,Rain
+TRIP-10268,12-12-2026 14:06,Saturday,Harborfront,Financial District,Comfort,Completed,6.61,17.7,1.3,1,3.75,19.53,0,Cash,4.5,4.7,Cloudy
+TRIP-10269,12-12-2026 15:56,Saturday,South Suburbs,Downtown,Economy,Completed,4.28,13.1,2,1.1,2.5,11.77,1.77,Digital Wallet,4.7,5,Fog
+TRIP-10270,12-12-2026 18:25,Saturday,Central Station,Harborfront,Economy,Completed,6.9,22,5.4,1,2.5,15.93,1,Cash,4.9,4.7,Cloudy
+TRIP-10271,12-12-2026 19:40,Saturday,Financial District,Tech Park,XL,Completed,9.44,22.3,3.8,1,4.5,29.94,2.99,Debit Card,4.5,5,Clear
+TRIP-10272,12-12-2026 21:14,Saturday,Midtown,Tech Park,Economy,Completed,4.05,9.6,3.9,1,2.5,9.56,0.96,Credit Card,5,5,Clear
+TRIP-10273,12-12-2026 23:14,Saturday,Downtown,Central Station,Comfort,Completed,14.23,30.3,5.7,1,3.75,34.99,3,Cash,4.8,4.4,Clear
+TRIP-10274,13-12-2026 00:35,Sunday,Financial District,University Area,Comfort,Completed,14.44,34.5,4.5,1.5,3.75,55.14,8.27,Digital Wallet,5,4.8,Cloudy
+TRIP-10275,13-12-2026 06:30,Sunday,Airport,North Suburbs,Economy,Completed,14.91,29.7,2.6,1.5,2.5,40.61,10.15,Credit Card,4.8,4.9,Rain
+TRIP-10276,13-12-2026 08:18,Sunday,Airport,Harborfront,Economy,Completed,22.43,63.9,4.5,1,2.5,44.27,6.64,Digital Wallet,4.5,4.1,Clear
+TRIP-10277,13-12-2026 09:11,Sunday,North Suburbs,Tech Park,XL,Completed,14.45,56.9,2.7,1.3,4.5,68.31,0,Digital Wallet,5,4.6,Rain
+TRIP-10278,13-12-2026 09:32,Sunday,Midtown,Harborfront,Economy,Cancelled by Rider,,,18,1,2.5,5,0,Digital Wallet,,,Clear
+TRIP-10279,13-12-2026 13:52,Sunday,North Suburbs,Downtown,EV,Completed,4.17,12.2,5.4,1.3,3,15.12,0,Digital Wallet,5,4.7,Rain
+TRIP-10280,13-12-2026 15:03,Sunday,Downtown,University Area,Comfort,Completed,13.69,48.5,8.2,1.3,3.75,52.75,0,Cash,4.2,5,Rain
+TRIP-10281,13-12-2026 20:34,Sunday,Midtown,Downtown,XL,Cancelled by Driver,,,10.5,1,4.5,0,0,Cash,,,Clear
+TRIP-10282,13-12-2026 20:59,Sunday,Central Station,Tech Park,Economy,Completed,3.54,13.2,5.7,2.1,2.5,20.73,0,Credit Card,4.8,4.6,Rain
+TRIP-10283,14-12-2026 03:55,Monday,Financial District,Tech Park,Economy,Completed,4.16,13.2,1,1,2.5,10.58,0,Corporate Account,4.4,4.6,Clear
+TRIP-10284,14-12-2026 07:38,Monday,Airport,Tech Park,EV,Completed,15.06,43.2,6.5,1,3,33.92,0,Cash,4.7,4.8,Clear
+TRIP-10285,14-12-2026 08:29,Monday,South Suburbs,South Suburbs,Economy,Completed,1.92,8.2,9.4,1.2,2.5,8.11,1.62,Credit Card,4.1,5,Clear
+TRIP-10286,14-12-2026 08:54,Monday,North Suburbs,University Area,Economy,Completed,12.13,28.3,11.4,1,2.5,23.52,3.53,Credit Card,5,5,Cloudy
+TRIP-10287,14-12-2026 08:59,Monday,South Suburbs,North Suburbs,Economy,Completed,8.61,20.8,5.3,1.4,2.5,24.64,2.46,Credit Card,5,5,Cloudy
+TRIP-10288,14-12-2026 13:22,Monday,South Suburbs,Midtown,Economy,Completed,5.27,14.2,1.2,1,2.5,12.11,1.82,Debit Card,4.6,4.5,Clear
+TRIP-10289,14-12-2026 16:11,Monday,Downtown,Airport,Economy,Completed,13.59,27.9,8.9,1,2.5,25.1,3.76,Digital Wallet,4.6,4.8,Clear
+TRIP-10290,14-12-2026 18:49,Monday,Harborfront,Central Station,Economy,Completed,6.56,15,5.2,1.6,2.5,22.07,5.52,Credit Card,5,4.6,Clear
+TRIP-10291,14-12-2026 19:36,Monday,University Area,Airport,XL,Completed,19.45,42.7,4.4,1,4.5,55.62,8.34,Digital Wallet,5,4.8,Clear
+TRIP-10292,14-12-2026 20:56,Monday,University Area,South Suburbs,EV,Cancelled by Rider,,,3.5,1.5,3,0,0,Digital Wallet,,,Rain
+TRIP-10293,14-12-2026 22:52,Monday,Downtown,Downtown,Economy,Completed,1.38,4.6,5.2,1,2.5,5.24,0,Debit Card,5,4.8,Clear
+TRIP-10294,15-12-2026 15:24,Tuesday,Central Station,South Suburbs,Economy,Completed,5.16,11.2,2.5,1,2.5,11.23,0,Credit Card,4.5,4.8,Cloudy
+TRIP-10295,15-12-2026 15:24,Tuesday,Downtown,Midtown,Comfort,Completed,11.18,20.7,5.5,1,3.75,27.21,0,Credit Card,4.4,5,Cloudy
+TRIP-10296,15-12-2026 15:42,Tuesday,Central Station,Airport,XL,Completed,15.93,43.1,9.5,1.2,4.5,59.54,8.93,Credit Card,4.5,4.7,Clear
+TRIP-10297,15-12-2026 15:43,Tuesday,Tech Park,North Suburbs,Economy,Cancelled by Rider,,,11.9,1.3,2.5,5,0,Credit Card,,,Rain
+TRIP-10298,15-12-2026 18:16,Tuesday,University Area,South Suburbs,EV,Completed,9.77,23.3,2.2,1.2,3,26.08,2.61,Credit Card,5,5,Clear
+TRIP-10299,15-12-2026 19:16,Tuesday,North Suburbs,South Suburbs,Economy,Completed,22.39,75.8,2.3,1,2.5,47.2,7.08,Debit Card,5,4.8,Clear
+TRIP-10300,15-12-2026 21:07,Tuesday,Airport,North Suburbs,Economy,Completed,19.36,39,4.2,1.2,2.5,41.42,8.28,Digital Wallet,5,4.6,Cloudy
