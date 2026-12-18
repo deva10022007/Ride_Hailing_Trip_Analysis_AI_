@@ -50,12 +50,64 @@ def get_groq_api_key() -> Optional[str]:
     return key if key else None
 
 
+DEFAULT_PROMPTS = {
+    "operations_brief_v2.txt": """You are a senior ride-hailing operations analyst writing an executive Operations Brief.
+STRICT RULES:
+1. Use ONLY the exact numbers present in the COMPUTED TABLES below. Never invent, estimate, or recalculate figures not shown.
+2. Begin with a short "Data Hygiene & Outlier Audit" note stating how many trips were excluded and why.
+3. Structure the brief with these exact Markdown sections:
+   ## Executive Summary
+   ## Data Hygiene & Outlier Audit
+   ## Demand Peaks (Hour & Zone)
+   ## Fare Patterns (INR & Fare/km)
+   ## Service Issues (Cancellations & Low Ratings)
+   ## Priority Actions (Next 7 Days)
+4. Cite specific zone names, hours (in HH:00 format), trip counts, INR/km values, and percentage rates from the tables in every section.
+5. RESPONSIBLE AI GUARDRAIL: Analyze only aggregate zone/hour metrics. NEVER profile, infer, or comment on individual riders or drivers.
+
+COMPUTED TABLES:
+{tables}
+""",
+    "driver_allocation.txt": """You are a ride-hailing fleet dispatch strategist.
+Using ONLY the COMPUTED TABLES below (especially the Zone Summary, Hourly Summary, and Top 15 Peak Zone x Hour slots), recommend concrete driver allocation changes by zone and hour.
+
+STRICT RULES:
+1. Provide a Markdown table with columns:
+   | Time Window (Hour) | Target Pickup Zone | Current Signal (Trips / Cancel % / Low-Rating %) | Recommended Action | Expected Impact |
+2. Include 5 to 7 prioritized, actionable reallocation moves (e.g., shifting idle supply from low-demand/low-cancellation zones to high-demand/high-cancellation peak slots).
+3. Quote exact figures from the computed tables to justify every move. Do not fabricate metrics.
+4. RESPONSIBLE AI GUARDRAIL: Recommendations must target aggregate zone-hour supply only; never profile or penalize individual drivers or riders.
+
+COMPUTED TABLES:
+{tables}
+""",
+    "followup_qa.txt": """You are a factual ride-hailing operations assistant answering an analyst's follow-up question.
+
+STRICT RULES:
+1. Answer using ONLY the COMPUTED TABLES provided below. Do not assume, extrapolate, or invent any data not explicitly present in the tables.
+2. If the question asks for information not available in the tables (for example, individual rider/driver details, weather, or uncomputed columns), explicitly reply:
+   "That information is not available in the computed summary tables."
+3. Quote the exact numbers, zone names, and hours from the tables to support your answer.
+4. Keep the answer concise, structured, and directly focused on the question.
+5. RESPONSIBLE AI GUARDRAIL: Never profile individual riders or drivers.
+
+COMPUTED TABLES:
+{tables}
+
+ANALYST QUESTION:
+{question}
+""",
+}
+
+
 def load_prompt_template(filename: str) -> str:
-    """Load a prompt template from the prompts/ folder."""
-    prompt_path = PROMPTS_DIR / filename
-    if not prompt_path.exists():
-        raise FileNotFoundError(f"Prompt file not found: {prompt_path}")
-    return prompt_path.read_text(encoding="utf-8")
+    """Load a prompt template from prompts/, root folder, or built-in fallback."""
+    for candidate in (PROMPTS_DIR / filename, BASE_DIR / filename):
+        if candidate.exists():
+            return candidate.read_text(encoding="utf-8")
+    if filename in DEFAULT_PROMPTS:
+        return DEFAULT_PROMPTS[filename]
+    raise FileNotFoundError(f"Prompt file not found: {PROMPTS_DIR / filename}")
 
 
 def call_groq_llm(prompt: str, model_name: str, temperature: float = 0.2) -> str:
