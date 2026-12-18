@@ -190,7 +190,18 @@ st.markdown(
 raw_df: Optional[pd.DataFrame] = None
 source_label = ""
 
-if uploaded_file is not None:
+# Check both data/trips.csv and root trips.csv
+sample_candidates = [BASE_DIR / "data" / "trips.csv", BASE_DIR / "trips.csv"]
+found_sample = next((p for p in sample_candidates if p.exists()), None)
+
+if use_sample:
+    if found_sample is not None:
+        raw_df = pd.read_csv(found_sample)
+        source_label = f"Bundled sample dataset: `{found_sample.relative_to(BASE_DIR)}`"
+    else:
+        st.error(f"Sample dataset not found. Expected `data/trips.csv` or `trips.csv` inside `{BASE_DIR}`.")
+        st.stop()
+elif uploaded_file is not None:
     try:
         raw_df = pd.read_csv(uploaded_file)
         source_label = f"Uploaded file: `{uploaded_file.name}`"
@@ -200,13 +211,12 @@ if uploaded_file is not None:
     except Exception as exc:
         st.error(f"Could not read the uploaded CSV file: {exc}")
         st.stop()
-elif st.session_state.get("use_sample_csv", True) and SAMPLE_CSV_PATH.exists():
-    raw_df = pd.read_csv(SAMPLE_CSV_PATH)
-    source_label = "Bundled sample dataset: `data/trips.csv`"
+elif st.session_state.get("use_sample_csv", True) and found_sample is not None:
+    raw_df = pd.read_csv(found_sample)
+    source_label = f"Bundled sample dataset: `{found_sample.relative_to(BASE_DIR)}`"
 else:
     st.info("Upload a `trips.csv` file in the sidebar or click **Load Sample Dataset** to begin.")
     st.stop()
-
 st.caption(f"Active dataset: {source_label} | Raw rows: {len(raw_df):,}")
 
 # Preview raw CSV
